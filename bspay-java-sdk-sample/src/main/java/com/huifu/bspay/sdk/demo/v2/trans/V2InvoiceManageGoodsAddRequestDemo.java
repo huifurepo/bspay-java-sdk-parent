@@ -75,6 +75,8 @@ public class V2InvoiceManageGoodsAddRequestDemo extends BaseCommonDemo {
         extendInfoMap.put("add_tax_spec_manage", "");
         // 说明
         extendInfoMap.put("ivc_remark", "ivc_remark");
+        // 加油枪号
+        // extendInfoMap.put("gun_number", "");
         return extendInfoMap;
     }
 

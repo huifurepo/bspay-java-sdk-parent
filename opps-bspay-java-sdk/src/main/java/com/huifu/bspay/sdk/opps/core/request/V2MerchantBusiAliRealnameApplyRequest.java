@@ -27,11 +27,6 @@ public class V2MerchantBusiAliRealnameApplyRequest extends BaseRequest {
     @JSONField(name = "huifu_id")
     private String huifuId;
     /**
-     * 主体信息
-     */
-    @JSONField(name = "auth_identity_info")
-    private String authIdentityInfo;
-    /**
      * 联系人信息
      */
     @JSONField(name = "contact_person_info")
@@ -45,11 +40,10 @@ public class V2MerchantBusiAliRealnameApplyRequest extends BaseRequest {
     public V2MerchantBusiAliRealnameApplyRequest() {
     }
 
-    public V2MerchantBusiAliRealnameApplyRequest(String reqSeqId, String reqDate, String huifuId, String authIdentityInfo, String contactPersonInfo) {
+    public V2MerchantBusiAliRealnameApplyRequest(String reqSeqId, String reqDate, String huifuId, String contactPersonInfo) {
         this.reqSeqId = reqSeqId;
         this.reqDate = reqDate;
         this.huifuId = huifuId;
-        this.authIdentityInfo = authIdentityInfo;
         this.contactPersonInfo = contactPersonInfo;
     }
 
@@ -75,14 +69,6 @@ public class V2MerchantBusiAliRealnameApplyRequest extends BaseRequest {
 
     public void setHuifuId(String huifuId) {
         this.huifuId = huifuId;
-    }
-
-    public String getAuthIdentityInfo() {
-        return authIdentityInfo;
-    }
-
-    public void setAuthIdentityInfo(String authIdentityInfo) {
-        this.authIdentityInfo = authIdentityInfo;
     }
 
     public String getContactPersonInfo() {

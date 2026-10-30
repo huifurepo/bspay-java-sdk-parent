@@ -22,7 +22,7 @@ public class V2MerchantBusiConfigRequest extends BaseRequest {
     @JSONField(name = "req_date")
     private String reqDate;
     /**
-     * 汇付客户Id
+     * 汇付商户号
      */
     @JSONField(name = "huifu_id")
     private String huifuId;

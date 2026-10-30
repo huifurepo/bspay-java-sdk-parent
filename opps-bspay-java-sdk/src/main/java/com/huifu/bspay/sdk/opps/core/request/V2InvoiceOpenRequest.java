@@ -32,6 +32,11 @@ public class V2InvoiceOpenRequest extends BaseRequest {
     @JSONField(name = "ext_mer_id")
     private String extMerId;
     /**
+     * 开票方式乐企联用模式下非斗拱交易必填 枚举： TRADE-交易即开票  PAY-支付即开票
+     */
+    @JSONField(name = "ivc_mode_code")
+    private String ivcModeCode;
+    /**
      * 渠道号汇付商户号为空时，必传；&lt;font color&#x3D;&quot;green&quot;&gt;示例值：6666000109812124&lt;/font&gt;
      */
     @JSONField(name = "channel_id")
@@ -91,6 +96,11 @@ public class V2InvoiceOpenRequest extends BaseRequest {
      */
     @JSONField(name = "estate_lease")
     private String estateLease;
+    /**
+     * 交易订单信息jsonObject格式，订单信息（乐企联用，AT联用模式必填）
+     */
+    @JSONField(name = "order_info")
+    private String orderInfo;
 
     @Override
     public FunctionCodeEnum getFunctionCode() {
@@ -100,11 +110,12 @@ public class V2InvoiceOpenRequest extends BaseRequest {
     public V2InvoiceOpenRequest() {
     }
 
-    public V2InvoiceOpenRequest(String reqSeqId, String reqDate, String huifuId, String extMerId, String channelId, String ivcType, String openType, String buyerName, String orderAmt, String redApplyReason, String redApplySource, String oriIvcCode, String oriIvcNumber, String goodsInfos, String estateSales, String estateLease) {
+    public V2InvoiceOpenRequest(String reqSeqId, String reqDate, String huifuId, String extMerId, String ivcModeCode, String channelId, String ivcType, String openType, String buyerName, String orderAmt, String redApplyReason, String redApplySource, String oriIvcCode, String oriIvcNumber, String goodsInfos, String estateSales, String estateLease, String orderInfo) {
         this.reqSeqId = reqSeqId;
         this.reqDate = reqDate;
         this.huifuId = huifuId;
         this.extMerId = extMerId;
+        this.ivcModeCode = ivcModeCode;
         this.channelId = channelId;
         this.ivcType = ivcType;
         this.openType = openType;
@@ -117,6 +128,7 @@ public class V2InvoiceOpenRequest extends BaseRequest {
         this.goodsInfos = goodsInfos;
         this.estateSales = estateSales;
         this.estateLease = estateLease;
+        this.orderInfo = orderInfo;
     }
 
     public String getReqSeqId() {
@@ -149,6 +161,14 @@ public class V2InvoiceOpenRequest extends BaseRequest {
 
     public void setExtMerId(String extMerId) {
         this.extMerId = extMerId;
+    }
+
+    public String getIvcModeCode() {
+        return ivcModeCode;
+    }
+
+    public void setIvcModeCode(String ivcModeCode) {
+        this.ivcModeCode = ivcModeCode;
     }
 
     public String getChannelId() {
@@ -245,6 +265,14 @@ public class V2InvoiceOpenRequest extends BaseRequest {
 
     public void setEstateLease(String estateLease) {
         this.estateLease = estateLease;
+    }
+
+    public String getOrderInfo() {
+        return orderInfo;
+    }
+
+    public void setOrderInfo(String orderInfo) {
+        this.orderInfo = orderInfo;
     }
 
 }

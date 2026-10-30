@@ -41,7 +41,7 @@ public class V2TradePayscorePayPayscorepayRequestDemo extends BaseCommonDemo {
         // 商品描述
         request.setGoodsDesc("bp充电");
         // 安全信息
-        request.setRiskCheckData(get52d96afbF87746fd9cb2Beb3e46d7bd5());
+        request.setRiskCheckData(getB48d154197b84a529bd3Feda38ffa3b2());
 
         // 设置非必填字段
         Map<String, Object> extendInfoMap = getExtendInfos();
@@ -60,21 +60,19 @@ public class V2TradePayscorePayPayscorepayRequestDemo extends BaseCommonDemo {
         // 设置非必填字段
         Map<String, Object> extendInfoMap = new HashMap<>();
         // 聚合反扫微信参数集合
-        // extendInfoMap.put("wx_data", get2678bcc52a4848679dc2413aa3da407f());
+        // extendInfoMap.put("wx_data", get5c00a5ea3cd34dc5Ae9fF5167eb94f47());
         // 是否延迟交易
         // extendInfoMap.put("delay_acct_flag", "");
         // 分账对象
-        // extendInfoMap.put("acct_split_bunch", get19a634c3D0034464Bcc050d33458448f());
+        // extendInfoMap.put("acct_split_bunch", getF21a5d75D6d54707884529421294c092());
         // 设备信息
-        // extendInfoMap.put("terminal_device_info", get471b78176649480eAacf4528fabca41b());
+        // extendInfoMap.put("terminal_device_info", get3d5fd6849934424685bc1ff795152fa4());
         // 交易备注
         // extendInfoMap.put("remark", "");
-        // 商户回调地址
-        // extendInfoMap.put("notify_url", "");
         return extendInfoMap;
     }
 
-    private static String get2678bcc52a4848679dc2413aa3da407f() {
+    private static String get5c00a5ea3cd34dc5Ae9fF5167eb94f47() {
         JSONObject dto = new JSONObject();
         // 子商户用户标识
         // dto.put("sub_openid", "test");
@@ -88,7 +86,7 @@ public class V2TradePayscorePayPayscorepayRequestDemo extends BaseCommonDemo {
         return dto.toJSONString();
     }
 
-    private static JSON getE3905e1c9bd4475c81bcEa7a29aa75f8() {
+    private static JSON get7f0b850248ce424c94c3F8b305f0c42a() {
         JSONObject dto = new JSONObject();
         // 分账金额
         // dto.put("div_amt", "test");
@@ -100,15 +98,15 @@ public class V2TradePayscorePayPayscorepayRequestDemo extends BaseCommonDemo {
         return dtoList;
     }
 
-    private static String get19a634c3D0034464Bcc050d33458448f() {
+    private static String getF21a5d75D6d54707884529421294c092() {
         JSONObject dto = new JSONObject();
         // 分账明细
-        // dto.put("acct_infos", getE3905e1c9bd4475c81bcEa7a29aa75f8());
+        // dto.put("acct_infos", get7f0b850248ce424c94c3F8b305f0c42a());
 
         return dto.toJSONString();
     }
 
-    private static String get52d96afbF87746fd9cb2Beb3e46d7bd5() {
+    private static String getB48d154197b84a529bd3Feda38ffa3b2() {
         JSONObject dto = new JSONObject();
         // ip地址
         dto.put("ip_address", "127.0.0.1");
@@ -122,7 +120,7 @@ public class V2TradePayscorePayPayscorepayRequestDemo extends BaseCommonDemo {
         return dto.toJSONString();
     }
 
-    private static String get471b78176649480eAacf4528fabca41b() {
+    private static String get3d5fd6849934424685bc1ff795152fa4() {
         JSONObject dto = new JSONObject();
         // 设备类型
         // dto.put("device_type", "");

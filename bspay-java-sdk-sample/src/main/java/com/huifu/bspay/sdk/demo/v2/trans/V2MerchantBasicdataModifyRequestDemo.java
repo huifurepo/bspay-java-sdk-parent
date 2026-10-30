@@ -35,7 +35,7 @@ public class V2MerchantBasicdataModifyRequestDemo extends BaseCommonDemo {
         // 汇付客户Id
         request.setHuifuId("6666000107932702");
         // 签约人jsonObject格式；agreement_info中选择电子签约时必填；个人商户填本人信息。
-        // request.setSignUserInfo(getAf1705feF3ab4d33920d69a5703d4c9a());
+        // request.setSignUserInfo(getDf3d2847Eb874473833231199f3f12d0());
 
         // 设置非必填字段
         Map<String, Object> extendInfoMap = getExtendInfos();
@@ -122,21 +122,21 @@ public class V2MerchantBasicdataModifyRequestDemo extends BaseCommonDemo {
         // 小票名称
         extendInfoMap.put("receipt_name", "小票上的名称");
         // *结算卡信息配置*
-        extendInfoMap.put("card_info", getEa4c041d969b4b0e9cd4Da4527178f5a());
+        extendInfoMap.put("card_info", get78bfc17bB758414e9323208c9e5e9945());
         // 结算协议图片文件
         // extendInfoMap.put("settle_agree_pic", "");
         // 取现信息配置
-        extendInfoMap.put("cash_config", get962298a3B48a4044B0d5Aae21e1b68d0());
+        extendInfoMap.put("cash_config", getC44a52d219ba423096ea85f394e5bab0());
         // 结算规则配置
-        extendInfoMap.put("settle_config", get5d0cb11a2c9848cfAc10E06069037393());
+        extendInfoMap.put("settle_config", get53535f2bE3df4eb0B5181cb563d0229b());
         // 商户主页URL
         // extendInfoMap.put("mer_url", "");
         // 商户ICP备案编号
         // extendInfoMap.put("mer_icp", "");
         // 受益人列表
-        // extendInfoMap.put("beneficiary_info", get56261336F2a345e98d9bA2f11be2d2d3());
+        // extendInfoMap.put("beneficiary_info", get9ffa01dd2d4a4a428d15Cf3c3f58acf2());
         // 协议信息
-        // extendInfoMap.put("agreement_info", getCc74bd6d35194d25Bd81Db77a3bbd837());
+        // extendInfoMap.put("agreement_info", get2a8c9d6318584b5e90da714b0bb660bf());
         // 营业执照图片
         // extendInfoMap.put("license_pic", "");
         // 授权委托书
@@ -150,13 +150,13 @@ public class V2MerchantBasicdataModifyRequestDemo extends BaseCommonDemo {
         // 店铺收银台/公司前台照
         // extendInfoMap.put("store_cashier_desk_pic", "");
         // 扩展资料包
-        // extendInfoMap.put("extended_material_list", getE23206d73d224ee1Ab9cB867a24167ab());
+        // extendInfoMap.put("extended_material_list", getD2bce094921b49feA2d0877bf9526e25());
         // 异步通知地址
         extendInfoMap.put("async_return_url", "archer://C_SSPM_NSPOSM_BUSIRESULT");
         // 斗拱e账户功能配置
-        // extendInfoMap.put("elec_acct_config", get10984485477a467888e131b2eb90aab9());
+        // extendInfoMap.put("elec_acct_config", getFb9928ad5227494cBd8fD96e531f8cae());
         // 股东信息
-        // extendInfoMap.put("share_holder_info_list", get8b07a749152740fdBa220eb870db43e3());
+        // extendInfoMap.put("share_holder_info_list", get66388b6b344241109953F87c667049db());
         // 外部商户号
         // extendInfoMap.put("ext_mer_id", "");
         // 备注
@@ -166,7 +166,7 @@ public class V2MerchantBasicdataModifyRequestDemo extends BaseCommonDemo {
         return extendInfoMap;
     }
 
-    private static String getEa4c041d969b4b0e9cd4Da4527178f5a() {
+    private static String get78bfc17bB758414e9323208c9e5e9945() {
         JSONObject dto = new JSONObject();
         // 结算账户类型
         dto.put("card_type", "1");
@@ -220,7 +220,7 @@ public class V2MerchantBasicdataModifyRequestDemo extends BaseCommonDemo {
         return dto.toJSONString();
     }
 
-    private static String get962298a3B48a4044B0d5Aae21e1b68d0() {
+    private static String getC44a52d219ba423096ea85f394e5bab0() {
         JSONObject dto = new JSONObject();
         // 状态
         dto.put("switch_state", "1");
@@ -248,7 +248,7 @@ public class V2MerchantBasicdataModifyRequestDemo extends BaseCommonDemo {
         return dtoList.toJSONString();
     }
 
-    private static String get5d0cb11a2c9848cfAc10E06069037393() {
+    private static String get53535f2bE3df4eb0B5181cb563d0229b() {
         JSONObject dto = new JSONObject();
         // 结算开关
         dto.put("settle_status", "1");
@@ -286,26 +286,26 @@ public class V2MerchantBasicdataModifyRequestDemo extends BaseCommonDemo {
         return dto.toJSONString();
     }
 
-    private static String get56261336F2a345e98d9bA2f11be2d2d3() {
+    private static String get9ffa01dd2d4a4a428d15Cf3c3f58acf2() {
         JSONObject dto = new JSONObject();
-        // 受益人名称
-        // dto.put("bo_name", "test");
-        // 受益人证件类型
-        // dto.put("bo_type", "test");
-        // 受益人证件号
-        // dto.put("bo_no", "test");
-        // 受益人证件有效期开始时间
-        // dto.put("bo_date_start", "test");
-        // 受益人证件有效期结束时间
-        // dto.put("bo_deadline", "test");
-        // 受益人地址
-        // dto.put("bo_address", "test");
         // 受益人手机号开通全域资金管理业务时必填；&lt;font color&#x3D;&quot;green&quot;&gt;示例值：13911111111&lt;/font&gt;
         // dto.put("bo_mobile_no", "test");
         // 最终受益人受益方式A01：直接或间接控股25%（含）以上 &lt;br/&gt;A02：通过人事、财务等其他方式对公司进行控制 &lt;br/&gt;A03：高级管理人员 &lt;br/&gt;A04：法人或公司负责人 &lt;br/&gt;A05：其他&lt;br/&gt;&lt;font color&#x3D;&quot;green&quot;&gt;示例值：A01&lt;/font&gt; &lt;br/&gt;开通全域资金管理业务时必填
         // dto.put("final_beneficiary_mode", "test");
         // 受益唯一ID
         // dto.put("bo_id", "");
+        // 受益人名称
+        // dto.put("bo_name", "");
+        // 受益人证件类型
+        // dto.put("bo_type", "");
+        // 受益人证件号
+        // dto.put("bo_no", "");
+        // 受益人证件有效期开始时间
+        // dto.put("bo_date_start", "");
+        // 受益人证件有效期结束时间
+        // dto.put("bo_deadline", "");
+        // 受益人地址
+        // dto.put("bo_address", "");
         // 受益人有效标识
         // dto.put("bo_stat", "");
 
@@ -314,7 +314,7 @@ public class V2MerchantBasicdataModifyRequestDemo extends BaseCommonDemo {
         return dtoList.toJSONString();
     }
 
-    private static String getAf1705feF3ab4d33920d69a5703d4c9a() {
+    private static String getDf3d2847Eb874473833231199f3f12d0() {
         JSONObject dto = new JSONObject();
         // 签约人类型
         // dto.put("type", "test");
@@ -328,7 +328,7 @@ public class V2MerchantBasicdataModifyRequestDemo extends BaseCommonDemo {
         return dto.toJSONString();
     }
 
-    private static String getCc74bd6d35194d25Bd81Db77a3bbd837() {
+    private static String get2a8c9d6318584b5e90da714b0bb660bf() {
         JSONObject dto = new JSONObject();
         // 协议类型
         // dto.put("agreement_type", "test");
@@ -344,19 +344,19 @@ public class V2MerchantBasicdataModifyRequestDemo extends BaseCommonDemo {
         return dto.toJSONString();
     }
 
-    private static String getE23206d73d224ee1Ab9cB867a24167ab() {
+    private static String getD2bce094921b49feA2d0877bf9526e25() {
         JSONObject dto = new JSONObject();
         // 文件id
-        // dto.put("file_id", "test");
+        // dto.put("file_id", "");
         // 文件类型
-        // dto.put("file_type", "test");
+        // dto.put("file_type", "");
 
         JSONArray dtoList = new JSONArray();
         dtoList.add(dto);
         return dtoList.toJSONString();
     }
 
-    private static String getA48deb7764264fd18f03568883022b0a() {
+    private static String get5e014a601c5648c291ddE1d03cbbc0b6() {
         JSONObject dto = new JSONObject();
         // 银行编码
         // dto.put("bank_code", "test");
@@ -388,7 +388,7 @@ public class V2MerchantBasicdataModifyRequestDemo extends BaseCommonDemo {
         return dtoList.toJSONString();
     }
 
-    private static String get10984485477a467888e131b2eb90aab9() {
+    private static String getFb9928ad5227494cBd8fD96e531f8cae() {
         JSONObject dto = new JSONObject();
         // 电子账户开关
         // dto.put("switch_state", "test");
@@ -401,7 +401,7 @@ public class V2MerchantBasicdataModifyRequestDemo extends BaseCommonDemo {
         // 角色类型
         // dto.put("role_type", "test");
         // 银行卡信息
-        // dto.put("elec_card_list", getA48deb7764264fd18f03568883022b0a());
+        // dto.put("elec_card_list", get5e014a601c5648c291ddE1d03cbbc0b6());
         // 中信签约短信流水号
         // dto.put("elec_acct_sign_seq_id", "");
         // 签约成功标志
@@ -410,7 +410,7 @@ public class V2MerchantBasicdataModifyRequestDemo extends BaseCommonDemo {
         return dto.toJSONString();
     }
 
-    private static String get8b07a749152740fdBa220eb870db43e3() {
+    private static String get66388b6b344241109953F87c667049db() {
         JSONObject dto = new JSONObject();
         // 股东姓名
         // dto.put("name", "test");

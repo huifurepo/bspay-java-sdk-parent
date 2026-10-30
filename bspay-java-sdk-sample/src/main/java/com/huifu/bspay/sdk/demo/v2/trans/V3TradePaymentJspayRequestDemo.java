@@ -60,27 +60,27 @@ public class V3TradePaymentJspayRequestDemo extends BaseCommonDemo {
         // 交易有效期
         extendInfoMap.put("time_expire", "20250518235959");
         // 微信参数集合
-        extendInfoMap.put("wx_data", get998445eeAb6c4ed488c875c610ab3481());
+        extendInfoMap.put("wx_data", get85120f9bDd264de6A4e0422f098c7355());
         // 支付宝参数集合
-        extendInfoMap.put("alipay_data", get00fbeb6156324125Bd0bEbe694ac88bd());
+        extendInfoMap.put("alipay_data", getDe19a9e4F274486aA6559c086a691c11());
         // 银联参数集合
-        extendInfoMap.put("unionpay_data", get5044cfb9E98447b7B92f535e29bdb171());
+        extendInfoMap.put("unionpay_data", get63c64cbf375848e090e77a3855891e31());
         // 数字人民币参数集合
-        // extendInfoMap.put("dc_data", get0f98e12487334e8a9e6567b76e3a52fc());
+        // extendInfoMap.put("dc_data", getC4622eba5b4a4ec6A8c1221a9eeca208());
         // 抖音参数集合
-        // extendInfoMap.put("dy_data", getA6b9cc38F0d24cd382e57696ed3ea727());
+        // extendInfoMap.put("dy_data", get324d50c409ac4311Bd9b60eb20233b5d());
         // 是否延迟交易
         extendInfoMap.put("delay_acct_flag", "N");
         // 手续费扣款标志
         // extendInfoMap.put("fee_flag", "");
         // 分账对象
-        extendInfoMap.put("acct_split_bunch", getF92558709e1d47889bd1Be63b20f615d());
+        extendInfoMap.put("acct_split_bunch", get36245e61314d420f9d46Dda38c6a4f35());
         // 传入分账遇到优惠的处理规则
         extendInfoMap.put("term_div_coupon_type", "0");
         // 补贴支付信息
-        // extendInfoMap.put("combinedpay_data", get8880b6224a434da6B8a922eab710043b());
+        // extendInfoMap.put("combinedpay_data", getD4775d1b6631421bAab88e89ef413730());
         // 补贴支付手续费承担方信息
-        // extendInfoMap.put("combinedpay_data_fee_info", getB1bf828fF83141c68a6b2e28ff333aea());
+        // extendInfoMap.put("combinedpay_data_fee_info", get868dce485add44d58959B9c0c5f516e6());
         // 禁用信用卡标记
         extendInfoMap.put("limit_pay_type", "NO_CREDIT");
         // 商户贴息标记
@@ -92,19 +92,19 @@ public class V3TradePaymentJspayRequestDemo extends BaseCommonDemo {
         // 备注
         extendInfoMap.put("remark", "string");
         // 安全信息
-        extendInfoMap.put("risk_check_data", getFea340757bdb43d5BecbD0066308e07c());
+        extendInfoMap.put("risk_check_data", getF80d5ad504504bf99d71C3c27de6da29());
         // 设备信息
-        extendInfoMap.put("terminal_device_data", getFb3c246d51f84741854aEb1d36be2601());
+        extendInfoMap.put("terminal_device_data", get6da78f6a885b46d8B6f5693184e456cf());
         // 异步通知地址
         extendInfoMap.put("notify_url", "http://www.baidu.com");
         // 手续费补贴信息
-        // extendInfoMap.put("trans_fee_allowance_info", getE02280afDc36435e8476D1e412d54648());
+        // extendInfoMap.put("trans_fee_allowance_info", getFea670c7412b48da938cF56d55173574());
         // 手续费场景标识
         // extendInfoMap.put("fee_sign", "");
         return extendInfoMap;
     }
 
-    private static JSON get973a97319e4c4a6c8a3091c2a1516d1a() {
+    private static JSON getE6944511844b44bd837078ecd9d1e312() {
         JSONObject dto = new JSONObject();
         // 商品编码
         dto.put("goods_id", "6934572310301");
@@ -122,10 +122,10 @@ public class V3TradePaymentJspayRequestDemo extends BaseCommonDemo {
         return dtoList;
     }
 
-    private static JSON get8d2d8a357b2e4c809dab549f0e5f59e8() {
+    private static JSON getFe3d5adc6efc4760917e0a6027187356() {
         JSONObject dto = new JSONObject();
         // 单品列表
-        dto.put("goods_detail", get973a97319e4c4a6c8a3091c2a1516d1a());
+        dto.put("goods_detail", getE6944511844b44bd837078ecd9d1e312());
         // 订单原价(元)
         dto.put("cost_price", "43.00");
         // 商品小票ID
@@ -134,7 +134,7 @@ public class V3TradePaymentJspayRequestDemo extends BaseCommonDemo {
         return dto;
     }
 
-    private static JSON get2551f2c6B06a4d71B5f4C39bfa719267() {
+    private static JSON get333ea237Be06486788f5F2dc3ff80316() {
         JSONObject dto = new JSONObject();
         // 门店id
         // dto.put("id", "");
@@ -148,15 +148,15 @@ public class V3TradePaymentJspayRequestDemo extends BaseCommonDemo {
         return dto;
     }
 
-    private static JSON get3ab5804a0a294a959fa9Db5e7cdf7f82() {
+    private static JSON get48c57353Ba16430a848d03a8b0cd183a() {
         JSONObject dto = new JSONObject();
         // 门店信息
-        // dto.put("store_info", get2551f2c6B06a4d71B5f4C39bfa719267());
+        // dto.put("store_info", get333ea237Be06486788f5F2dc3ff80316());
 
         return dto;
     }
 
-    private static String get998445eeAb6c4ed488c875c610ab3481() {
+    private static String get85120f9bDd264de6A4e0422f098c7355() {
         JSONObject dto = new JSONObject();
         // 子商户应用ID
         dto.put("sub_appid", "wxdfe9a5d141f96685");
@@ -167,7 +167,7 @@ public class V3TradePaymentJspayRequestDemo extends BaseCommonDemo {
         // 商品描述
         // dto.put("body", "");
         // 商品详情
-        dto.put("detail", get8d2d8a357b2e4c809dab549f0e5f59e8());
+        dto.put("detail", getFe3d5adc6efc4760917e0a6027187356());
         // 设备号
         // dto.put("device_info", "");
         // 订单优惠标记
@@ -177,7 +177,7 @@ public class V3TradePaymentJspayRequestDemo extends BaseCommonDemo {
         // 开发票入口开放标识
         // dto.put("receipt", "");
         // 场景信息
-        dto.put("scene_info", get3ab5804a0a294a959fa9Db5e7cdf7f82());
+        dto.put("scene_info", get48c57353Ba16430a848d03a8b0cd183a());
         // 终端ip
         // dto.put("spbill_create_ip", "");
         // 单品优惠标识
@@ -190,7 +190,7 @@ public class V3TradePaymentJspayRequestDemo extends BaseCommonDemo {
         return dto.toJSONString();
     }
 
-    private static JSON get7d4ef20d844e4c3689d22849072e9e8b() {
+    private static JSON getE18015089704421cA81c13f537021fa9() {
         JSONObject dto = new JSONObject();
         // 卡类型
         dto.put("card_type", "");
@@ -214,7 +214,7 @@ public class V3TradePaymentJspayRequestDemo extends BaseCommonDemo {
         return dto;
     }
 
-    private static JSON getF381573c898149cb8188979228516838() {
+    private static JSON get3da721e4274c4d00885712dd9acb45f5() {
         JSONObject dto = new JSONObject();
         // 商品的编号
         dto.put("goods_id", "12312321");
@@ -238,7 +238,7 @@ public class V3TradePaymentJspayRequestDemo extends BaseCommonDemo {
         return dtoList;
     }
 
-    private static JSON get67f8575eEd42465e8e635c1ca5b47532() {
+    private static JSON getE4f93fab82124aa3942bBfe12ada2ee7() {
         JSONObject dto = new JSONObject();
         // 姓名
         // dto.put("name", "");
@@ -258,7 +258,7 @@ public class V3TradePaymentJspayRequestDemo extends BaseCommonDemo {
         return dto;
     }
 
-    private static String get00fbeb6156324125Bd0bEbe694ac88bd() {
+    private static String getDe19a9e4F274486aA6559c086a691c11() {
         JSONObject dto = new JSONObject();
         // 支付宝的店铺编号
         dto.put("alipay_store_id", "");
@@ -267,9 +267,9 @@ public class V3TradePaymentJspayRequestDemo extends BaseCommonDemo {
         // 买家支付宝账号
         dto.put("buyer_logon_id", "string");
         // 业务扩展参数
-        dto.put("extend_params", get7d4ef20d844e4c3689d22849072e9e8b());
+        dto.put("extend_params", getE18015089704421cA81c13f537021fa9());
         // 订单包含的商品列表信息
-        dto.put("goods_detail", getF381573c898149cb8188979228516838());
+        dto.put("goods_detail", get3da721e4274c4d00885712dd9acb45f5());
         // 商户原始订单号
         dto.put("merchant_order_no", "string");
         // 商户操作员编号
@@ -281,7 +281,7 @@ public class V3TradePaymentJspayRequestDemo extends BaseCommonDemo {
         // 商户门店编号
         dto.put("store_id", "");
         // 外部指定买家
-        // dto.put("ext_user_info", get67f8575eEd42465e8e635c1ca5b47532());
+        // dto.put("ext_user_info", getE4f93fab82124aa3942bBfe12ada2ee7());
         // 订单标题
         // dto.put("subject", "");
         // 商家门店名称
@@ -298,7 +298,7 @@ public class V3TradePaymentJspayRequestDemo extends BaseCommonDemo {
         return dto.toJSONString();
     }
 
-    private static JSON getA2b536b5848b4d038f4781eba2d43101() {
+    private static JSON getCb16c6bd3bef4bd58dd7B33da9a24dc1() {
         JSONObject dto = new JSONObject();
         // 商户类别
         // dto.put("mer_cat_code", "");
@@ -312,7 +312,7 @@ public class V3TradePaymentJspayRequestDemo extends BaseCommonDemo {
         return dto;
     }
 
-    private static String get6fa4c53bAffe448dA13f130b3f9454b1() {
+    private static String get66044de8De53476895f1Cd71a21f0a91() {
         JSONObject dto = new JSONObject();
         // 服务商订单编号
         // dto.put("pnr_order_id", "");
@@ -324,7 +324,7 @@ public class V3TradePaymentJspayRequestDemo extends BaseCommonDemo {
         return dto.toJSONString();
     }
 
-    private static String get5044cfb9E98447b7B92f535e29bdb171() {
+    private static String get63c64cbf375848e090e77a3855891e31() {
         JSONObject dto = new JSONObject();
         // 二维码
         // dto.put("qr_code", "");
@@ -341,7 +341,7 @@ public class V3TradePaymentJspayRequestDemo extends BaseCommonDemo {
         // 收款方附言
         // dto.put("payee_comments", "");
         // 收款方信息
-        // dto.put("payee_info", getA2b536b5848b4d038f4781eba2d43101());
+        // dto.put("payee_info", getCb16c6bd3bef4bd58dd7B33da9a24dc1());
         // 银联分配的服务商机构标识码
         // dto.put("pnr_ins_id_cd", "");
         // 请求方自定义域
@@ -351,7 +351,7 @@ public class V3TradePaymentJspayRequestDemo extends BaseCommonDemo {
         // 银联用户标识
         // dto.put("user_id", "");
         // 服务商信息
-        // dto.put("pid_info", get6fa4c53bAffe448dA13f130b3f9454b1());
+        // dto.put("pid_info", get66044de8De53476895f1Cd71a21f0a91());
         // 银联支付标识
         // dto.put("app_up_identifier", "");
         // 交易支付渠道
@@ -364,7 +364,7 @@ public class V3TradePaymentJspayRequestDemo extends BaseCommonDemo {
         return dto.toJSONString();
     }
 
-    private static String get0f98e12487334e8a9e6567b76e3a52fc() {
+    private static String getC4622eba5b4a4ec6A8c1221a9eeca208() {
         JSONObject dto = new JSONObject();
         // 数字货币银行编号
         // dto.put("digital_bank_no", "");
@@ -372,7 +372,7 @@ public class V3TradePaymentJspayRequestDemo extends BaseCommonDemo {
         return dto.toJSONString();
     }
 
-    private static String get11e98d74Dfc844a99b4679a44bb0b069() {
+    private static String get882db1b2B0ee4e84925478665885c2b6() {
         JSONObject dto = new JSONObject();
         // 场景类型
         // dto.put("type", "");
@@ -388,7 +388,7 @@ public class V3TradePaymentJspayRequestDemo extends BaseCommonDemo {
         return dto.toJSONString();
     }
 
-    private static String getA6b9cc38F0d24cd382e57696ed3ea727() {
+    private static String get324d50c409ac4311Bd9b60eb20233b5d() {
         JSONObject dto = new JSONObject();
         // 子商户应用ID
         // dto.put("sub_appid", "");
@@ -397,7 +397,7 @@ public class V3TradePaymentJspayRequestDemo extends BaseCommonDemo {
         // 终端ip
         // dto.put("order_ip", "");
         // 抖音H5支付请求信息
-        // dto.put("h5_info", get11e98d74Dfc844a99b4679a44bb0b069());
+        // dto.put("h5_info", get882db1b2B0ee4e84925478665885c2b6());
         // 第三方appid，渠道商、商户在第三方注册的appid，抖音js、小程序支付时必填
         // dto.put("third_part_app_id", "");
         // 第三方openid，渠道商、商户在第三方注册的openid
@@ -416,7 +416,7 @@ public class V3TradePaymentJspayRequestDemo extends BaseCommonDemo {
         return dto.toJSONString();
     }
 
-    private static JSON getC329f691Ebb74a3aAe524a1920e8d5b0() {
+    private static JSON get20a23795Dc0c4bca805c9ac60192f086() {
         JSONObject dto = new JSONObject();
         // 分账接收方ID
         dto.put("huifu_id", "6666000109133323");
@@ -432,10 +432,10 @@ public class V3TradePaymentJspayRequestDemo extends BaseCommonDemo {
         return dtoList;
     }
 
-    private static String getF92558709e1d47889bd1Be63b20f615d() {
+    private static String get36245e61314d420f9d46Dda38c6a4f35() {
         JSONObject dto = new JSONObject();
         // 分账明细
-        dto.put("acct_infos", getC329f691Ebb74a3aAe524a1920e8d5b0());
+        dto.put("acct_infos", get20a23795Dc0c4bca805c9ac60192f086());
         // 百分比分账标志
         // dto.put("percentage_flag", "");
         // 是否净值分账
@@ -444,7 +444,7 @@ public class V3TradePaymentJspayRequestDemo extends BaseCommonDemo {
         return dto.toJSONString();
     }
 
-    private static String get8880b6224a434da6B8a922eab710043b() {
+    private static String getD4775d1b6631421bAab88e89ef413730() {
         JSONObject dto = new JSONObject();
         // 补贴方汇付商户号
         // dto.put("huifu_id", "test");
@@ -460,7 +460,7 @@ public class V3TradePaymentJspayRequestDemo extends BaseCommonDemo {
         return dtoList.toJSONString();
     }
 
-    private static String getB1bf828fF83141c68a6b2e28ff333aea() {
+    private static String get868dce485add44d58959B9c0c5f516e6() {
         JSONObject dto = new JSONObject();
         // 补贴支付手续费承担方汇付编号
         // dto.put("huifu_id", "");
@@ -470,7 +470,7 @@ public class V3TradePaymentJspayRequestDemo extends BaseCommonDemo {
         return dto.toJSONString();
     }
 
-    private static String getFea340757bdb43d5BecbD0066308e07c() {
+    private static String getF80d5ad504504bf99d71C3c27de6da29() {
         JSONObject dto = new JSONObject();
         // ip地址
         dto.put("ip_addr", "180.167.105.130");
@@ -484,7 +484,7 @@ public class V3TradePaymentJspayRequestDemo extends BaseCommonDemo {
         return dto.toJSONString();
     }
 
-    private static String getFb3c246d51f84741854aEb1d36be2601() {
+    private static String get6da78f6a885b46d8B6f5693184e456cf() {
         JSONObject dto = new JSONObject();
         // 商户设备类型
         // dto.put("mer_device_type", "test");
@@ -526,7 +526,7 @@ public class V3TradePaymentJspayRequestDemo extends BaseCommonDemo {
         return dto.toJSONString();
     }
 
-    private static String getE02280afDc36435e8476D1e412d54648() {
+    private static String getFea670c7412b48da938cF56d55173574() {
         JSONObject dto = new JSONObject();
         // 补贴手续费金额
         // dto.put("allowance_fee_amt", "");

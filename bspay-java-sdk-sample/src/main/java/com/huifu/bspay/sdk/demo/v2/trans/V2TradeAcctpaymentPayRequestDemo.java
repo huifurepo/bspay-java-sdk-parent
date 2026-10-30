@@ -35,9 +35,9 @@ public class V2TradeAcctpaymentPayRequestDemo extends BaseCommonDemo {
         // 支付金额
         request.setOrdAmt("0.01");
         // 分账对象
-        request.setAcctSplitBunch(get9c29fa2e73524f6680262d660bfa5335());
+        request.setAcctSplitBunch(get024aa3d3C4cb4d769720303f7da3852d());
         // 安全信息
-        request.setRiskCheckData(getE947651a90b340abA9110bb2ffa7106b());
+        request.setRiskCheckData(get5065d14f06e94d9695ea638c013b3f66());
         // 资金类型资金类型。支付渠道为中信E管家时，资金类型必填（[详见说明](https://paas.huifu.com/open/doc/api/#/yuer/api_zxegjzllx)）
         // request.setFundType("test");
         // 手续费承担方标识余额支付手续费承担方标识；商户余额支付扣收规则为接口指定承担方时必填！枚举值：&lt;br/&gt;OUT：出款方；&lt;br/&gt;IN：分账接受方。&lt;br/&gt;&lt;font color&#x3D;&quot;green&quot;&gt;示例值：IN&lt;/font&gt;
@@ -67,7 +67,7 @@ public class V2TradeAcctpaymentPayRequestDemo extends BaseCommonDemo {
         // extendInfoMap.put("good_desc", "");
         // 备注
         // extendInfoMap.put("remark", "");
-        // 是否延迟交易
+        // 是否延迟分账
         // extendInfoMap.put("delay_acct_flag", "");
         // 出款方账户号
         // extendInfoMap.put("out_acct_id", "");
@@ -75,10 +75,16 @@ public class V2TradeAcctpaymentPayRequestDemo extends BaseCommonDemo {
         // extendInfoMap.put("acct_channel", "");
         // 余额支付安全核验方式
         // extendInfoMap.put("verify_type", "");
+        // 支付类型
+        // extendInfoMap.put("imaxn_pay", "");
+        // 验证成功后跳转地址
+        // extendInfoMap.put("imax_pay_callback_url", "");
+        // 异步通知地址
+        // extendInfoMap.put("notify_url", "");
         return extendInfoMap;
     }
 
-    private static JSON getFae5f7e17de84c098c5dF86a5d97af14() {
+    private static JSON getDb32d472Da114089Be378d3f9e03f03e() {
         JSONObject dto = new JSONObject();
         // 分账接收方ID
         dto.put("huifu_id", "6666000109133323");
@@ -94,10 +100,10 @@ public class V2TradeAcctpaymentPayRequestDemo extends BaseCommonDemo {
         return dtoList;
     }
 
-    private static String get9c29fa2e73524f6680262d660bfa5335() {
+    private static String get024aa3d3C4cb4d769720303f7da3852d() {
         JSONObject dto = new JSONObject();
         // 分账明细
-        dto.put("acct_infos", getFae5f7e17de84c098c5dF86a5d97af14());
+        dto.put("acct_infos", getDb32d472Da114089Be378d3f9e03f03e());
         // 百分比分账标志
         // dto.put("percentage_flag", "");
         // 是否净值分账
@@ -106,7 +112,7 @@ public class V2TradeAcctpaymentPayRequestDemo extends BaseCommonDemo {
         return dto.toJSONString();
     }
 
-    private static String getE947651a90b340abA9110bb2ffa7106b() {
+    private static String get5065d14f06e94d9695ea638c013b3f66() {
         JSONObject dto = new JSONObject();
         // 转账原因
         dto.put("transfer_type", "04");

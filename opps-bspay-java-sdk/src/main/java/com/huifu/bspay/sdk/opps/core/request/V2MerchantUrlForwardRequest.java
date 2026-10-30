@@ -31,6 +31,11 @@ public class V2MerchantUrlForwardRequest extends BaseRequest {
      */
     @JSONField(name = "store_id")
     private String storeId;
+    /**
+     * 上级汇付Id如果head_office_flag&#x3D;0，则字段必填，如果head_office_flag&#x3D;1，上级汇付Id不可传
+     */
+    @JSONField(name = "head_huifu_id")
+    private String headHuifuId;
 
     @Override
     public FunctionCodeEnum getFunctionCode() {
@@ -40,11 +45,12 @@ public class V2MerchantUrlForwardRequest extends BaseRequest {
     public V2MerchantUrlForwardRequest() {
     }
 
-    public V2MerchantUrlForwardRequest(String reqSeqId, String reqDate, String upperHuifuId, String storeId) {
+    public V2MerchantUrlForwardRequest(String reqSeqId, String reqDate, String upperHuifuId, String storeId, String headHuifuId) {
         this.reqSeqId = reqSeqId;
         this.reqDate = reqDate;
         this.upperHuifuId = upperHuifuId;
         this.storeId = storeId;
+        this.headHuifuId = headHuifuId;
     }
 
     public String getReqSeqId() {
@@ -77,6 +83,14 @@ public class V2MerchantUrlForwardRequest extends BaseRequest {
 
     public void setStoreId(String storeId) {
         this.storeId = storeId;
+    }
+
+    public String getHeadHuifuId() {
+        return headHuifuId;
+    }
+
+    public void setHeadHuifuId(String headHuifuId) {
+        this.headHuifuId = headHuifuId;
     }
 
 }

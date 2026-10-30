@@ -231,6 +231,16 @@ public class V2MerchantBasicdataEntRequest extends BaseRequest {
      */
     @JSONField(name = "store_cashier_desk_pic")
     private String storeCashierDeskPic;
+    /**
+     * 对公卡信息
+     */
+    @JSONField(name = "material_card_info")
+    private String materialCardInfo;
+    /**
+     * 总部客群当head_office_flag为1时，必填；枚举值包含，0 集团客户，1大型商业综合体，2品牌连锁客户；
+     */
+    @JSONField(name = "head_type")
+    private String headType;
 
     @Override
     public FunctionCodeEnum getFunctionCode() {
@@ -240,7 +250,7 @@ public class V2MerchantBasicdataEntRequest extends BaseRequest {
     public V2MerchantBasicdataEntRequest() {
     }
 
-    public V2MerchantBasicdataEntRequest(String reqSeqId, String reqDate, String upperHuifuId, String regName, String shortName, String receiptName, String entType, String mcc, String busiType, String sceneType, String licensePic, String licenseCode, String licenseValidityType, String licenseBeginDate, String licenseEndDate, String foundDate, String regCapital, String regDistrictId, String regDetail, String districtId, String detailAddr, String legalName, String legalCertType, String legalCertNo, String legalCertValidityType, String legalCertBeginDate, String legalCertEndDate, String legalAddr, String legalCertBackPic, String legalCertFrontPic, String contactMobileNo, String contactEmail, String loginName, String regAcctPic, String cardInfo, String settleCardFrontPic, String settleCertBackPic, String settleCertFrontPic, String authEntrustPic, String headHuifuId, String merIcp, String storeHeaderPic, String storeIndoorPic, String storeCashierDeskPic) {
+    public V2MerchantBasicdataEntRequest(String reqSeqId, String reqDate, String upperHuifuId, String regName, String shortName, String receiptName, String entType, String mcc, String busiType, String sceneType, String licensePic, String licenseCode, String licenseValidityType, String licenseBeginDate, String licenseEndDate, String foundDate, String regCapital, String regDistrictId, String regDetail, String districtId, String detailAddr, String legalName, String legalCertType, String legalCertNo, String legalCertValidityType, String legalCertBeginDate, String legalCertEndDate, String legalAddr, String legalCertBackPic, String legalCertFrontPic, String contactMobileNo, String contactEmail, String loginName, String regAcctPic, String cardInfo, String settleCardFrontPic, String settleCertBackPic, String settleCertFrontPic, String authEntrustPic, String headHuifuId, String merIcp, String storeHeaderPic, String storeIndoorPic, String storeCashierDeskPic, String materialCardInfo, String headType) {
         this.reqSeqId = reqSeqId;
         this.reqDate = reqDate;
         this.upperHuifuId = upperHuifuId;
@@ -285,6 +295,8 @@ public class V2MerchantBasicdataEntRequest extends BaseRequest {
         this.storeHeaderPic = storeHeaderPic;
         this.storeIndoorPic = storeIndoorPic;
         this.storeCashierDeskPic = storeCashierDeskPic;
+        this.materialCardInfo = materialCardInfo;
+        this.headType = headType;
     }
 
     public String getReqSeqId() {
@@ -637,6 +649,22 @@ public class V2MerchantBasicdataEntRequest extends BaseRequest {
 
     public void setStoreCashierDeskPic(String storeCashierDeskPic) {
         this.storeCashierDeskPic = storeCashierDeskPic;
+    }
+
+    public String getMaterialCardInfo() {
+        return materialCardInfo;
+    }
+
+    public void setMaterialCardInfo(String materialCardInfo) {
+        this.materialCardInfo = materialCardInfo;
+    }
+
+    public String getHeadType() {
+        return headType;
+    }
+
+    public void setHeadType(String headType) {
+        this.headType = headType;
     }
 
 }

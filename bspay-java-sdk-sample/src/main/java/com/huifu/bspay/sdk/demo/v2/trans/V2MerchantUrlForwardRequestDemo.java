@@ -34,6 +34,8 @@ public class V2MerchantUrlForwardRequestDemo extends BaseCommonDemo {
         request.setUpperHuifuId("6666000108290240");
         // 门店号
         request.setStoreId("store128");
+        // 上级汇付Id如果head_office_flag&#x3D;0，则字段必填，如果head_office_flag&#x3D;1，上级汇付Id不可传
+        // request.setHeadHuifuId("test");
 
         // 设置非必填字段
         Map<String, Object> extendInfoMap = getExtendInfos();
@@ -63,8 +65,6 @@ public class V2MerchantUrlForwardRequestDemo extends BaseCommonDemo {
         extendInfoMap.put("template_id", "155625");
         // 商户身份
         // extendInfoMap.put("head_office_flag", "");
-        // 上级汇付Id
-        // extendInfoMap.put("head_huifu_id", "");
         // 使用上级微信、支付宝商户号发起交易
         // extendInfoMap.put("use_chains_flag", "");
         // 小微经营类型

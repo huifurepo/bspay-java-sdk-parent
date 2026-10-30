@@ -37,11 +37,11 @@ public class V2TradeHostingPaymentHtrefundRequestDemo extends BaseCommonDemo {
         // 原交易请求日期
         request.setOrgReqDate("20240229");
         // 安全信息线上交易退款必填，参见线上退款接口；jsonObject字符串
-        request.setRiskCheckData(getD826c3096785458dBc8b01c6777e35b0());
+        request.setRiskCheckData(get23e26cf0945b48fa956a9cf1d9de0bc2());
         // 设备信息线上交易退款必填，参见线上退款接口；jsonObject字符串
-        request.setTerminalDeviceData(getEd3f08adA40c41768ceaC05bd276cbf7());
+        request.setTerminalDeviceData(get2a00d4edBc624d72A543F7981bbb91a4());
         // 大额转账支付账户信息数据jsonObject格式；银行大额转账支付交易退款申请时必填
-        // request.setBankInfoData(get849b0a0043c246c1B69bB43d2a2339c1());
+        // request.setBankInfoData(get8715a51e6c3f4b4c8220F0c99a839c2e());
 
         // 设置非必填字段
         Map<String, Object> extendInfoMap = getExtendInfos();
@@ -66,7 +66,7 @@ public class V2TradeHostingPaymentHtrefundRequestDemo extends BaseCommonDemo {
         // 原交易请求流水号
         extendInfoMap.put("org_req_seq_id", "202207099803123123199941");
         // 分账对象
-        extendInfoMap.put("acct_split_bunch", get9bd41f6c14e846f09f9363c3ed43df51());
+        extendInfoMap.put("acct_split_bunch", get49056c85Ad904b4fB10e9184a2a9ef46());
         // 备注
         // extendInfoMap.put("remark", "");
         // 是否垫资退款
@@ -78,11 +78,13 @@ public class V2TradeHostingPaymentHtrefundRequestDemo extends BaseCommonDemo {
         // 异步通知地址
         extendInfoMap.put("notify_url", "http://www.baidu.com");
         // 抖音拓展参数集合
-        // extendInfoMap.put("dy_data", get5867b38731174c9d9e4457b715935a28());
+        // extendInfoMap.put("dy_data", get5557f4f4Ccc04255820eEe2ef2fae63c());
+        // 子单退款信息列表
+        // extendInfoMap.put("sub_orders_request", get71c30c76C15b427eB5f138660e74cae2());
         return extendInfoMap;
     }
 
-    private static JSON getFe3996d580ce46b8946dF444fe0dcf43() {
+    private static JSON get8c84d690642f48ce8b4c5b44e6f1441c() {
         JSONObject dto = new JSONObject();
         // 分账金额
         dto.put("div_amt", "0.12");
@@ -96,18 +98,18 @@ public class V2TradeHostingPaymentHtrefundRequestDemo extends BaseCommonDemo {
         return dtoList;
     }
 
-    private static String get9bd41f6c14e846f09f9363c3ed43df51() {
+    private static String get49056c85Ad904b4fB10e9184a2a9ef46() {
         JSONObject dto = new JSONObject();
         // 分账明细
-        dto.put("acct_infos", getFe3996d580ce46b8946dF444fe0dcf43());
+        dto.put("acct_infos", get8c84d690642f48ce8b4c5b44e6f1441c());
 
         return dto.toJSONString();
     }
 
-    private static String getD826c3096785458dBc8b01c6777e35b0() {
+    private static String get23e26cf0945b48fa956a9cf1d9de0bc2() {
         JSONObject dto = new JSONObject();
         // ip地址
-        // dto.put("ip_addr", "");
+        dto.put("ip_addr", "127.0.0.1");
         // 基站地址
         // dto.put("base_station", "");
         // 纬度
@@ -118,7 +120,7 @@ public class V2TradeHostingPaymentHtrefundRequestDemo extends BaseCommonDemo {
         return dto.toJSONString();
     }
 
-    private static String getEd3f08adA40c41768ceaC05bd276cbf7() {
+    private static String get2a00d4edBc624d72A543F7981bbb91a4() {
         JSONObject dto = new JSONObject();
         // 设备类型
         dto.put("device_type", "4");
@@ -140,7 +142,7 @@ public class V2TradeHostingPaymentHtrefundRequestDemo extends BaseCommonDemo {
         return dto.toJSONString();
     }
 
-    private static String get849b0a0043c246c1B69bB43d2a2339c1() {
+    private static String get8715a51e6c3f4b4c8220F0c99a839c2e() {
         JSONObject dto = new JSONObject();
         // 省份付款方为对公账户时必填，参见省市地区码；示例值：0013
         // dto.put("province", "test");
@@ -156,12 +158,56 @@ public class V2TradeHostingPaymentHtrefundRequestDemo extends BaseCommonDemo {
         return dto.toJSONString();
     }
 
-    private static String get5867b38731174c9d9e4457b715935a28() {
+    private static String get5557f4f4Ccc04255820eEe2ef2fae63c() {
         JSONObject dto = new JSONObject();
         // 退款原因
         // dto.put("refund_desc", "");
 
         return dto.toJSONString();
+    }
+
+    private static String get8fc59e80664a4493B9a0796467c8a91a() {
+        JSONObject dto = new JSONObject();
+        // 分账金额
+        // dto.put("div_amt", "test");
+        // 分账接收方ID
+        // dto.put("huifu_id", "test");
+
+        return dto.toJSONString();
+    }
+
+    private static String getE42dd76d256b4a4595b43b74f719c75c() {
+        JSONObject dto = new JSONObject();
+        // 分账信息列表
+        // dto.put("acct_infos", get8fc59e80664a4493B9a0796467c8a91a());
+
+        return dto.toJSONString();
+    }
+
+    private static String get71c30c76C15b427eB5f138660e74cae2() {
+        JSONObject dto = new JSONObject();
+        // 子单请求日期
+        // dto.put("sub_req_date", "test");
+        // 子单请求流水号
+        // dto.put("sub_req_seq_id", "test");
+        // 子单商户号
+        // dto.put("sub_huifu_id", "test");
+        // 子单申请退款金额
+        // dto.put("sub_ord_amt", "test");
+        // 原子单交易请求日期
+        // dto.put("org_sub_req_date", "test");
+        // 原子单交易全局流水号
+        // dto.put("org_sub_hf_seq_id", "");
+        // 原子单交易请求流水号
+        // dto.put("org_sub_req_seq_id", "");
+        // 分账对象
+        // dto.put("acct_split_bunch", getE42dd76d256b4a4595b43b74f719c75c());
+        // 子单备注
+        // dto.put("sub_remark", "");
+
+        JSONArray dtoList = new JSONArray();
+        dtoList.add(dto);
+        return dtoList.toJSONString();
     }
 
 }

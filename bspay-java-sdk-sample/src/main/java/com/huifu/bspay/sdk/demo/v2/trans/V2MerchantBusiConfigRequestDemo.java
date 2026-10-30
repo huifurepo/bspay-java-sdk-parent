@@ -30,7 +30,7 @@ public class V2MerchantBusiConfigRequestDemo extends BaseCommonDemo {
         request.setReqSeqId(SequenceTools.getReqSeqId32());
         // 请求日期
         request.setReqDate(DateTools.getCurrentDateYYYYMMDD());
-        // 汇付客户Id
+        // 汇付商户号
         request.setHuifuId("6666000108854952");
         // 业务开通类型
         request.setFeeType("02");

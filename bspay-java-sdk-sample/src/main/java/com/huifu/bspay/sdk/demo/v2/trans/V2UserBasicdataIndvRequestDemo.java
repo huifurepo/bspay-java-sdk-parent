@@ -74,7 +74,7 @@ public class V2UserBasicdataIndvRequestDemo extends BaseCommonDemo {
         // 拓展方字段
         extendInfoMap.put("expand_id", "");
         // 文件列表
-        extendInfoMap.put("file_list", getE0dde9e7D5a54431Ac1c9947d57b9ead());
+        extendInfoMap.put("file_list", get76b3e6cfDeae48a68bcc9ca9af1c2feb());
         // 所属行业
         // extendInfoMap.put("mcc", "");
         // 省
@@ -86,7 +86,7 @@ public class V2UserBasicdataIndvRequestDemo extends BaseCommonDemo {
         return extendInfoMap;
     }
 
-    private static String getE0dde9e7D5a54431Ac1c9947d57b9ead() {
+    private static String get76b3e6cfDeae48a68bcc9ca9af1c2feb() {
         JSONObject dto = new JSONObject();
         // 文件类型
         dto.put("file_type", "F04");

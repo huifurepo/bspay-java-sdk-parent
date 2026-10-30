@@ -112,10 +112,15 @@ public class V2UserBasicdataEntRequest extends BaseRequest {
     @JSONField(name = "contact_mobile")
     private String contactMobile;
     /**
-     * 管理员账号如需短信通知则必填；&lt;font color&#x3D;&quot;green&quot;&gt;示例值：Lg20220222013747&lt;/font&gt;
+     * 管理员账号如需短信通知则必填；升级LV3必填&lt;font color&#x3D;&quot;green&quot;&gt;示例值：Lg20220222013747&lt;/font&gt;
      */
     @JSONField(name = "login_name")
     private String loginName;
+    /**
+     * 公司类型
+     */
+    @JSONField(name = "ent_type")
+    private String entType;
 
     @Override
     public FunctionCodeEnum getFunctionCode() {
@@ -125,7 +130,7 @@ public class V2UserBasicdataEntRequest extends BaseRequest {
     public V2UserBasicdataEntRequest() {
     }
 
-    public V2UserBasicdataEntRequest(String reqSeqId, String reqDate, String regName, String licenseCode, String licenseValidityType, String licenseBeginDate, String licenseEndDate, String regProvId, String regAreaId, String regDistrictId, String regDetail, String legalName, String legalCertType, String legalCertNo, String legalCertValidityType, String legalCertBeginDate, String legalCertEndDate, String legalCertNationality, String contactName, String contactMobile, String loginName) {
+    public V2UserBasicdataEntRequest(String reqSeqId, String reqDate, String regName, String licenseCode, String licenseValidityType, String licenseBeginDate, String licenseEndDate, String regProvId, String regAreaId, String regDistrictId, String regDetail, String legalName, String legalCertType, String legalCertNo, String legalCertValidityType, String legalCertBeginDate, String legalCertEndDate, String legalCertNationality, String contactName, String contactMobile, String loginName, String entType) {
         this.reqSeqId = reqSeqId;
         this.reqDate = reqDate;
         this.regName = regName;
@@ -147,6 +152,7 @@ public class V2UserBasicdataEntRequest extends BaseRequest {
         this.contactName = contactName;
         this.contactMobile = contactMobile;
         this.loginName = loginName;
+        this.entType = entType;
     }
 
     public String getReqSeqId() {
@@ -315,6 +321,14 @@ public class V2UserBasicdataEntRequest extends BaseRequest {
 
     public void setLoginName(String loginName) {
         this.loginName = loginName;
+    }
+
+    public String getEntType() {
+        return entType;
+    }
+
+    public void setEntType(String entType) {
+        this.entType = entType;
     }
 
 }

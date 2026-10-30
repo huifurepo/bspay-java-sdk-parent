@@ -6,6 +6,22 @@ package com.huifu.bspay.sdk.opps.core.enums;
  */
 public enum FunctionCodeEnum {
     /**
+     * 开票商品修改
+     */
+    V2_INVOICE_MANAGE_GOODS_MODIFY("v2.invoice.manage.goods.modify", "开票商品修改"),
+    /**
+     * 协议申请列表查询
+     */
+    V2_AGREEMENT_APPLY_LIST("v2.agreement.apply.list", "协议申请列表查询"),
+    /**
+     * 电子协议拒签
+     */
+    V2_AGREEMENT_ELECT_REJECTSIGN("v2.agreement.elect.rejectsign", "电子协议拒签"),
+    /**
+     * 电子协议签署链接重发
+     */
+    V2_AGREEMENT_ELECT_SIGNURL_RESEND("v2.agreement.elect.signurl.resend", "电子协议签署链接重发"),
+    /**
      * 确认收货提醒
      */
     V3_TRADE_HOSTING_PAYMENT_RECEIPT_CONFIRM("v3.trade.hosting.payment.receipt.confirm", "确认收货提醒"),
