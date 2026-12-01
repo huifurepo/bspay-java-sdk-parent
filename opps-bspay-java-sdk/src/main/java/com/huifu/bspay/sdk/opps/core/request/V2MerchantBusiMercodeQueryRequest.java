@@ -4,7 +4,7 @@ import com.alibaba.fastjson.annotation.JSONField;
 import com.huifu.bspay.sdk.opps.core.enums.FunctionCodeEnum;
 
 /**
- * 商户微信支付宝ID查询
+ * 商户AT商户号查询
  *
  * @author sdk-generator
  * @Description
@@ -31,6 +31,11 @@ public class V2MerchantBusiMercodeQueryRequest extends BaseRequest {
      */
     @JSONField(name = "pay_way")
     private String payWay;
+    /**
+     * 费率类型
+     */
+    @JSONField(name = "fee_type")
+    private String feeType;
 
     @Override
     public FunctionCodeEnum getFunctionCode() {
@@ -40,11 +45,12 @@ public class V2MerchantBusiMercodeQueryRequest extends BaseRequest {
     public V2MerchantBusiMercodeQueryRequest() {
     }
 
-    public V2MerchantBusiMercodeQueryRequest(String huifuId, String reqDate, String reqSeqId, String payWay) {
+    public V2MerchantBusiMercodeQueryRequest(String huifuId, String reqDate, String reqSeqId, String payWay, String feeType) {
         this.huifuId = huifuId;
         this.reqDate = reqDate;
         this.reqSeqId = reqSeqId;
         this.payWay = payWay;
+        this.feeType = feeType;
     }
 
     public String getHuifuId() {
@@ -77,6 +83,14 @@ public class V2MerchantBusiMercodeQueryRequest extends BaseRequest {
 
     public void setPayWay(String payWay) {
         this.payWay = payWay;
+    }
+
+    public String getFeeType() {
+        return feeType;
+    }
+
+    public void setFeeType(String feeType) {
+        this.feeType = feeType;
     }
 
 }

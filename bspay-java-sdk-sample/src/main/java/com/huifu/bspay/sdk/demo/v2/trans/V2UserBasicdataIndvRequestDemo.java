@@ -86,7 +86,7 @@ public class V2UserBasicdataIndvRequestDemo extends BaseCommonDemo {
         return extendInfoMap;
     }
 
-    private static String get76b3e6cfDeae48a68bcc9ca9af1c2feb() {
+    private static Object get76b3e6cfDeae48a68bcc9ca9af1c2feb() {
         JSONObject dto = new JSONObject();
         // 文件类型
         dto.put("file_type", "F04");
@@ -97,7 +97,7 @@ public class V2UserBasicdataIndvRequestDemo extends BaseCommonDemo {
 
         JSONArray dtoList = new JSONArray();
         dtoList.add(dto);
-        return dtoList.toJSONString();
+        return dtoList;
     }
 
 }

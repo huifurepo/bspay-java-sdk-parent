@@ -5,7 +5,7 @@
 
     <groupId>com.huifu.bspay.sdk</groupId>
     <artifactId>dg-java-sdk</artifactId>
-    <version>3.0.43</version>
+    <version>3.0.44</version>
     <packaging>jar</packaging>
     <name>${project.artifactId} - ${project.version}</name>
     <inceptionYear>2021</inceptionYear>
@@ -38,6 +38,14 @@
 
     <distributionManagement>
         <repository>
+            <id>oss</id>
+            <url>https://oss.sonatype.org/service/local/staging/deploy/maven2/</url>
+        </repository>
+        <snapshotRepository>
+            <id>oss</id>
+            <url>https://oss.sonatype.org/content/repositories/snapshots</url>
+        </snapshotRepository>
+  <!--      <repository>
             <id>nexus</id>
             <name>Releases</name>
             <url>http://nexus.huifutest.com/repository/releases/</url>
@@ -46,7 +54,7 @@
             <id>nexus</id>
             <name>Snapshots</name>
             <url>http://nexus.huifutest.com/repository/snapshots/</url>
-        </snapshotRepository>
+        </snapshotRepository>-->
     </distributionManagement>
 
     <build>
@@ -61,7 +69,7 @@
                     <encoding>UTF-8</encoding>
                 </configuration>
             </plugin>
-    <!--        <plugin>
+      <!--      <plugin>
                 <groupId>org.sonatype.central</groupId>
                 <artifactId>central-publishing-maven-plugin</artifactId>
                 <version>0.8.0</version>
@@ -101,7 +109,7 @@
                     </execution>
                 </executions>
             </plugin>
- <!--           <plugin>
+         <!--   <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-gpg-plugin</artifactId>
                 <version>1.5</version>

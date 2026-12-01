@@ -11,7 +11,7 @@ import com.huifu.bspay.sdk.demo.core.Identify;
 import com.huifu.bspay.sdk.opps.core.request.V2MerchantBusiMercodeQueryRequest;
 
 /**
- * 商户微信支付宝ID查询 - 示例
+ * 商户AT商户号查询 - 示例
  *
  * @author sdk-generator
  * @Description
@@ -34,6 +34,8 @@ public class V2MerchantBusiMercodeQueryRequestDemo extends BaseCommonDemo {
         request.setReqSeqId(SequenceTools.getReqSeqId32());
         // 入驻通道类型
         request.setPayWay("A");
+        // 费率类型
+        request.setFeeType("02");
 
         // 设置非必填字段
         Map<String, Object> extendInfoMap = getExtendInfos();
@@ -51,8 +53,6 @@ public class V2MerchantBusiMercodeQueryRequestDemo extends BaseCommonDemo {
     private static Map<String, Object> getExtendInfos() {
         // 设置非必填字段
         Map<String, Object> extendInfoMap = new HashMap<>();
-        // 费率类型
-        extendInfoMap.put("fee_type", "02");
         return extendInfoMap;
     }
 

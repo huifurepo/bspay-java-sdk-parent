@@ -35,7 +35,7 @@ public class V2UserBusiOpenRequestDemo extends BaseCommonDemo {
         // 渠道商/商户汇付Id
         request.setUpperHuifuId("6666000003084836");
         // 签约人信息当电子回单配置开关为开通时必填;当用户升级LV3，并且开通 取现、余额支付、账户充值或者延迟支付任一功能时必填
-        // request.setSignUserInfo(get924a19609f8548539bbf4f57831ff987());
+        // request.setSignUserInfo(get98f44e7502d64c44Acbe2e78aeeeb056());
 
         // 设置非必填字段
         Map<String, Object> extendInfoMap = getExtendInfos();
@@ -54,35 +54,35 @@ public class V2UserBusiOpenRequestDemo extends BaseCommonDemo {
         // 设置非必填字段
         Map<String, Object> extendInfoMap = new HashMap<>();
         // 结算信息配置列表
-        extendInfoMap.put("settle_config_list", get4dbc3de7C40b40c19d9c388f682890cd());
+        extendInfoMap.put("settle_config_list", getDcd77d30B0a84de78cfb0340bde454b7());
         // 结算卡信息
-        extendInfoMap.put("card_info", get56624ee8Ad9c4a5e889dA1cef8a18df0());
+        extendInfoMap.put("card_info", get0d83af7d9c0042838e6a86506d091966());
         // 取现配置列表
-        extendInfoMap.put("cash_config", getEac9fc516d8043c7B4441403898d4a43());
+        extendInfoMap.put("cash_config", get9c30e6a7120c48a8A2d5804f4d9865a1());
         // 文件列表
-        extendInfoMap.put("file_list", getD417123084fc4ce7B3fd588055896555());
+        extendInfoMap.put("file_list", getE6424c90E0304bdd81a2A222547b1367());
         // 延迟入账开关
         // extendInfoMap.put("delay_flag", "");
         // 斗拱e账户功能配置
-        extendInfoMap.put("elec_acct_config", getC61ddd2a04ab44949196F7f8f601236b());
+        extendInfoMap.put("elec_acct_config", get9d627af4779a408cAe39Feff8caaa2de());
         // 异步请求地址
         extendInfoMap.put("async_return_url", "");
         // 电子回单配置
-        // extendInfoMap.put("elec_receipt_config", get819f4c0899454f319bd5490871308232());
+        // extendInfoMap.put("elec_receipt_config", getCd4be4c5131b4f86Bc2c684e8357d8e6());
         // 用户等级
         // extendInfoMap.put("account_level", "");
         // 余额支付配置
-        // extendInfoMap.put("balance_pay_config", get0af3c352800349c7A575274a27a69beb());
+        // extendInfoMap.put("balance_pay_config", get6efcc68a6fac4d048dc60b352502fce3());
         // 账户充值配置
-        // extendInfoMap.put("account_recharge_config", getBd4053a468264a5b9fd5C0cc33a860de());
+        // extendInfoMap.put("account_recharge_config", getC0810d59417543a59439854e99ba0682());
         // 延迟交易配置
-        // extendInfoMap.put("delay_pay_config", getDc0ef2d528094355855e6039e235bce1());
+        // extendInfoMap.put("delay_pay_config", get48b28b95C9764c13B400F0aa9f406170());
         // 协议信息实体
-        // extendInfoMap.put("agreement_info", getE6cbc075Db3247349f5eCcb33fdb561d());
+        // extendInfoMap.put("agreement_info", get328f1f837619438b9a2aF57034901bed());
         return extendInfoMap;
     }
 
-    private static String get4dbc3de7C40b40c19d9c388f682890cd() {
+    private static String getDcd77d30B0a84de78cfb0340bde454b7() {
         JSONObject dto = new JSONObject();
         // 结算周期
         dto.put("settle_cycle", "D1");
@@ -120,7 +120,7 @@ public class V2UserBusiOpenRequestDemo extends BaseCommonDemo {
         return dtoList.toJSONString();
     }
 
-    private static String get56624ee8Ad9c4a5e889dA1cef8a18df0() {
+    private static String get0d83af7d9c0042838e6a86506d091966() {
         JSONObject dto = new JSONObject();
         // 卡类型
         dto.put("card_type", "0");
@@ -152,7 +152,7 @@ public class V2UserBusiOpenRequestDemo extends BaseCommonDemo {
         return dto.toJSONString();
     }
 
-    private static String getEac9fc516d8043c7B4441403898d4a43() {
+    private static String get9c30e6a7120c48a8A2d5804f4d9865a1() {
         JSONObject dto = new JSONObject();
         // 提现手续费（固定/元）fix_amt与fee_rate至少填写一项， 需保留小数点后两位，不收费请填写0.00；&lt;font color&#x3D;&quot;green&quot;&gt;示例值：1.00&lt;/font&gt;注：当cash_type&#x3D;D1时为节假日取现手续费
         dto.put("fix_amt", "0.03");
@@ -178,7 +178,7 @@ public class V2UserBusiOpenRequestDemo extends BaseCommonDemo {
         return dtoList.toJSONString();
     }
 
-    private static String getD417123084fc4ce7B3fd588055896555() {
+    private static String getE6424c90E0304bdd81a2A222547b1367() {
         JSONObject dto = new JSONObject();
         // 文件类型
         dto.put("file_type", "F02");
@@ -192,7 +192,7 @@ public class V2UserBusiOpenRequestDemo extends BaseCommonDemo {
         return dtoList.toJSONString();
     }
 
-    private static String get32f52ad06c8a4ea1Ae728edf893a0490() {
+    private static String get6b4009a1443b43e79a0d3e9ad46bfcc1() {
         JSONObject dto = new JSONObject();
         // 银行所在省
         dto.put("prov_id", "440000");
@@ -224,7 +224,7 @@ public class V2UserBusiOpenRequestDemo extends BaseCommonDemo {
         return dtoList.toJSONString();
     }
 
-    private static String getC61ddd2a04ab44949196F7f8f601236b() {
+    private static String get9d627af4779a408cAe39Feff8caaa2de() {
         JSONObject dto = new JSONObject();
         // 电子账户开关
         dto.put("switch_state", "1");
@@ -239,7 +239,7 @@ public class V2UserBusiOpenRequestDemo extends BaseCommonDemo {
         // 签约成功标志
         dto.put("sign_success_flag", "Y");
         // 银行卡信息
-        dto.put("elec_card_list", get32f52ad06c8a4ea1Ae728edf893a0490());
+        dto.put("elec_card_list", get6b4009a1443b43e79a0d3e9ad46bfcc1());
         // 用户类型
         // dto.put("user_type", "");
         // 中信签约短信流水号
@@ -248,7 +248,7 @@ public class V2UserBusiOpenRequestDemo extends BaseCommonDemo {
         return dto.toJSONString();
     }
 
-    private static String get819f4c0899454f319bd5490871308232() {
+    private static String getCd4be4c5131b4f86Bc2c684e8357d8e6() {
         JSONObject dto = new JSONObject();
         // 电子回单开关
         // dto.put("switch_state", "test");
@@ -256,7 +256,7 @@ public class V2UserBusiOpenRequestDemo extends BaseCommonDemo {
         return dto.toJSONString();
     }
 
-    private static String get924a19609f8548539bbf4f57831ff987() {
+    private static String get98f44e7502d64c44Acbe2e78aeeeb056() {
         JSONObject dto = new JSONObject();
         // 签约人类型
         // dto.put("type", "test");
@@ -270,7 +270,7 @@ public class V2UserBusiOpenRequestDemo extends BaseCommonDemo {
         return dto.toJSONString();
     }
 
-    private static String get0af3c352800349c7A575274a27a69beb() {
+    private static String get6efcc68a6fac4d048dc60b352502fce3() {
         JSONObject dto = new JSONObject();
         // 手续费(%)
         // dto.put("fee_rate", "test");
@@ -288,7 +288,7 @@ public class V2UserBusiOpenRequestDemo extends BaseCommonDemo {
         return dto.toJSONString();
     }
 
-    private static String getBd4053a468264a5b9fd5C0cc33a860de() {
+    private static String getC0810d59417543a59439854e99ba0682() {
         JSONObject dto = new JSONObject();
         // 手续费(%)
         // dto.put("fee_rate", "test");
@@ -304,7 +304,7 @@ public class V2UserBusiOpenRequestDemo extends BaseCommonDemo {
         return dto.toJSONString();
     }
 
-    private static String getDc0ef2d528094355855e6039e235bce1() {
+    private static String get48b28b95C9764c13B400F0aa9f406170() {
         JSONObject dto = new JSONObject();
         // 开通状态
         // dto.put("switch_state", "test");
@@ -312,7 +312,7 @@ public class V2UserBusiOpenRequestDemo extends BaseCommonDemo {
         return dto.toJSONString();
     }
 
-    private static String getE6cbc075Db3247349f5eCcb33fdb561d() {
+    private static String get328f1f837619438b9a2aF57034901bed() {
         JSONObject dto = new JSONObject();
         // 协议类型
         // dto.put("agreement_type", "test");

@@ -97,10 +97,10 @@ public class V2InvoiceOpenRequest extends BaseRequest {
     @JSONField(name = "estate_lease")
     private String estateLease;
     /**
-     * 交易订单信息jsonObject格式，订单信息（乐企联用，AT联用模式必填）
+     * 交易订单信息jsonArray格式，订单信息（乐企联用，AT联用模式必填）
      */
-    @JSONField(name = "order_info")
-    private String orderInfo;
+    @JSONField(name = "order_infos")
+    private String orderInfos;
 
     @Override
     public FunctionCodeEnum getFunctionCode() {
@@ -110,7 +110,7 @@ public class V2InvoiceOpenRequest extends BaseRequest {
     public V2InvoiceOpenRequest() {
     }
 
-    public V2InvoiceOpenRequest(String reqSeqId, String reqDate, String huifuId, String extMerId, String ivcModeCode, String channelId, String ivcType, String openType, String buyerName, String orderAmt, String redApplyReason, String redApplySource, String oriIvcCode, String oriIvcNumber, String goodsInfos, String estateSales, String estateLease, String orderInfo) {
+    public V2InvoiceOpenRequest(String reqSeqId, String reqDate, String huifuId, String extMerId, String ivcModeCode, String channelId, String ivcType, String openType, String buyerName, String orderAmt, String redApplyReason, String redApplySource, String oriIvcCode, String oriIvcNumber, String goodsInfos, String estateSales, String estateLease, String orderInfos) {
         this.reqSeqId = reqSeqId;
         this.reqDate = reqDate;
         this.huifuId = huifuId;
@@ -128,7 +128,7 @@ public class V2InvoiceOpenRequest extends BaseRequest {
         this.goodsInfos = goodsInfos;
         this.estateSales = estateSales;
         this.estateLease = estateLease;
-        this.orderInfo = orderInfo;
+        this.orderInfos = orderInfos;
     }
 
     public String getReqSeqId() {
@@ -267,12 +267,12 @@ public class V2InvoiceOpenRequest extends BaseRequest {
         this.estateLease = estateLease;
     }
 
-    public String getOrderInfo() {
-        return orderInfo;
+    public String getOrderInfos() {
+        return orderInfos;
     }
 
-    public void setOrderInfo(String orderInfo) {
-        this.orderInfo = orderInfo;
+    public void setOrderInfos(String orderInfos) {
+        this.orderInfos = orderInfos;
     }
 
 }

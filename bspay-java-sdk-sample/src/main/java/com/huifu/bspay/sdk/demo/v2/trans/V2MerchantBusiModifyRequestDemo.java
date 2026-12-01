@@ -33,11 +33,11 @@ public class V2MerchantBusiModifyRequestDemo extends BaseCommonDemo {
         // 汇付客户Id
         request.setHuifuId("6666000103668046");
         // *协议信息实体*jsonObject字符串；[签约协议材料说明](https://cloudpnrcdn.oss-cn-shanghai.aliyuncs.com/opps/api/prod/download_file/kyc/KYC-%E5%95%86%E6%88%B7%E5%90%88%E5%90%8C%E7%AD%BE%E7%BA%A6%E8%A7%84%E5%88%99.xlsx)&lt;br/&gt;若未签署过协议的情况下，调用该接口时必填；&lt;br/&gt;若已签署过纸质或电子协议下，调用该接口时必填，且只可以选择纸质或电子协议；&lt;br/&gt;若已签署过挂网协议下，调用该接口时，选填。
-        request.setAgreementInfo(getFa55923fC2d6483fB40034b57533c679());
+        request.setAgreementInfo(getA1c34dcbE134419a8126Be7d379a5c9c());
         // *线上业务类型编码*开通快捷、网银、余额支付Pro版、银行大额转账、分账比例&gt;30%、代扣必填；参见[线上业务类型编码及补充材料说明](https://cloudpnrcdn.oss-cn-shanghai.aliyuncs.com/opps/api/prod/download_file/kyc/KYC-%E7%BA%BF%E4%B8%8A%E4%B8%9A%E5%8A%A1%E7%B1%BB%E5%9E%8B%E7%BC%96%E7%A0%81%E5%8F%8A%E8%A1%A5%E5%85%85%E6%9D%90%E6%96%99%E8%AF%B4%E6%98%8E.xlsx)；&lt;font color&#x3D;&quot;green&quot;&gt;示例值：H7999AL&lt;/font&gt;
         // request.setOnlineBusiType("test");
         // 签约人jsonObject字符串；agreement_info中选择电子签约时必填；个人商户填本人信息。
-        // request.setSignUserInfo(getA7b56f0b78b74c61AbecC4ed3ea15bf6());
+        // request.setSignUserInfo(getA69cb1a9D7934d06Ab19E79dfffbf85e());
         // 代扣场景withhold_flag开通需填写 1:权益投流(订阅),2:非权益投流(订阅),3:保险缴纳,4:道路通行费(ETC),5:公共事业(水电煤)缴费,6:物业缴费
         // request.setWithholdPayScene("test");
 
@@ -80,23 +80,23 @@ public class V2MerchantBusiModifyRequestDemo extends BaseCommonDemo {
         // 商户业务类型
         // extendInfoMap.put("mer_bus_type", "");
         // 线上费率配置
-        // extendInfoMap.put("online_fee_conf_list", get4ac5fff288a34ac3Bdc5989b00d1edf1());
+        // extendInfoMap.put("online_fee_conf_list", get588212ec44524cb59ce488958782c0b5());
         // 支付宝配置对象
-        extendInfoMap.put("ali_conf_list", get535af30dE2f14ad69841E9fcb7a95716());
+        extendInfoMap.put("ali_conf_list", getC337a9a39c00453aB9a94d4284472739());
         // 微信配置对象
-        extendInfoMap.put("wx_conf_list", get36bf1c2f0bf24f8a8fd39675ed1b021f());
+        extendInfoMap.put("wx_conf_list", get5dc568b47c1b41158b35B8b15c0734fb());
         // 银联二维码配置对象
-        extendInfoMap.put("union_conf_list", get9ea086279d6a4d0d9330E6e40b55bddf());
+        extendInfoMap.put("union_conf_list", get783a8666Efe1404681630a0c2cc7fa97());
         // 银行卡支付配置信息
-        extendInfoMap.put("bank_card_conf", get790f276d862e48d8B01fE2e690e0e250());
+        extendInfoMap.put("bank_card_conf", get5940c05fF8a448c0Af7e5bef6522798f());
         // *余额支付配置对象*
-        extendInfoMap.put("balance_pay_config", getFacd221974d440bf8a9eB1984f5943b1());
+        extendInfoMap.put("balance_pay_config", getBfc6094c3a0343b3A5ffE9d6bbf3937d());
         // 补贴支付
-        extendInfoMap.put("combine_pay_config", get6725a4189ab7447a8ebfE033dc3cc458());
+        extendInfoMap.put("combine_pay_config", getE78af34eF5b5465fB0c65c0c16ea4e9d());
         // 线上手续费承担方配置
-        // extendInfoMap.put("online_pay_fee_conf_list", get5379d0a89c6e4c89A02926c6b05b5b98());
+        // extendInfoMap.put("online_pay_fee_conf_list", get5118dd1cE02b4e408664Ab5498a003ff());
         // 全域资金管理配置(华通银行)
-        // extendInfoMap.put("out_order_funds_config", getCababba719dd457083e99d18c38532bb());
+        // extendInfoMap.put("out_order_funds_config", get80eb6f55B83a428dAb76629c1d6e4cd8());
         // 异步消息接收地址
         extendInfoMap.put("async_return_url", "http://callback.example.com/sspm/testVirgo");
         // 业务开通结果异步消息接收地址
@@ -104,15 +104,15 @@ public class V2MerchantBusiModifyRequestDemo extends BaseCommonDemo {
         // 交易异步应答地址
         extendInfoMap.put("recon_resp_addr", "http://callback.example.com/sspm/testVirgo");
         // *运营媒介*
-        // extendInfoMap.put("online_media_info_list", getB25246ad3b9447198d0a4fac0ab10450());
+        // extendInfoMap.put("online_media_info_list", get49fcd9c3F9b94b87B3a1B5151b5f3806());
         // *补充文件信息*
-        // extendInfoMap.put("extended_material_list", get61966f16B1eb4ca193e7F3bbdb034e6b());
+        // extendInfoMap.put("extended_material_list", get90fe81beFffa425f9900780abd2b7d6e());
         // 商户开通强制延迟标记
         // extendInfoMap.put("forced_delay_flag", "");
         // 微信直连配置对象
-        // extendInfoMap.put("wx_zl_conf", getBc3c15758a314d418122291dda43bf2d());
+        // extendInfoMap.put("wx_zl_conf", get1e1c95b3Ea45423c887dFa88ab799293());
         // 支付宝直连配置对象
-        // extendInfoMap.put("ali_zl_conf", getFff133434e6a4cbd9e49C33a11c2da87());
+        // extendInfoMap.put("ali_zl_conf", get9522595eA80e4028Af24976f865d4f4a());
         // 开户费用值(元)
         // extendInfoMap.put("enter_fee", "");
         // 开户费用类型
@@ -124,37 +124,37 @@ public class V2MerchantBusiModifyRequestDemo extends BaseCommonDemo {
         // 是否支持撤销
         // extendInfoMap.put("support_revoke", "");
         // 分账配置信息
-        // extendInfoMap.put("split_conf_info", get2e79e0f8Dfa641aaAbe00cfc52d792d9());
+        // extendInfoMap.put("split_conf_info", get88a5c6cf765647ebB990D9c38cad84f4());
         // 银联线上收银台
-        // extendInfoMap.put("uni_app_payment_config", getB0f5629fD96f42779e96415a5e034b93());
+        // extendInfoMap.put("uni_app_payment_config", get2ec9b470Dc304f2d87e23f7361dec0e3());
         // 资金归集开通标记
         // extendInfoMap.put("fund_collection_flag", "");
         // 代发配置
-        // extendInfoMap.put("surrogate_config_list", getF8203121Db1444f9A724632a461bb794());
+        // extendInfoMap.put("surrogate_config_list", get1b63be86018f48df9c0587c62ea0ce51());
         // 大额支付配置
-        // extendInfoMap.put("large_amt_pay_config", get7994c6b214bb43269d9e471aad9c9619());
+        // extendInfoMap.put("large_amt_pay_config", get9e01d033910d42e992d65f2a84f032db());
         // 统一收银台开关
         // extendInfoMap.put("half_pay_host_flag", "");
         // 代发复核配置
-        // extendInfoMap.put("agent_recheck_config", get73b318df8691470f9dedD51fe0080064());
+        // extendInfoMap.put("agent_recheck_config", get56845c6d0314448bA33a98ac93f6bbbd());
         // 商户开通网银充值开关
         // extendInfoMap.put("online_recharge_flag", "");
         // 是否开通垫资退款
         // extendInfoMap.put("refund_mend_open_flag", "");
         // 捷行付配置
-        // extendInfoMap.put("jxf_conf_info", get95e6f12344e7482cBc98Cea89e932cb4());
+        // extendInfoMap.put("jxf_conf_info", get2d34db1c19004577B08cD2f6ce30cf84());
         // 合单支付配置信息
-        // extendInfoMap.put("merge_pay_config_info", get7865978bDaa1425bA4de340294477601());
+        // extendInfoMap.put("merge_pay_config_info", getAcb53ea3D02b4136Ab428e46c66fcd30());
         // 是否开通账单支付
         // extendInfoMap.put("bill_payment_flag", "");
         // 交易应答返回推送系统号
         // extendInfoMap.put("recon_resp_sys_id", "");
         // 抖音配置对象对象
-        // extendInfoMap.put("dy_conf_list", getF0c1086a526544e39b7125fb4b0b66d9());
+        // extendInfoMap.put("dy_conf_list", get7913e0cc213b4874A73e9d4a31f44ea0());
         return extendInfoMap;
     }
 
-    private static String getFa55923fC2d6483fB40034b57533c679() {
+    private static String getA1c34dcbE134419a8126Be7d379a5c9c() {
         JSONObject dto = new JSONObject();
         // *协议类型*
         dto.put("agreement_type", "0");
@@ -172,7 +172,7 @@ public class V2MerchantBusiModifyRequestDemo extends BaseCommonDemo {
         return dto.toJSONString();
     }
 
-    private static String get4ac5fff288a34ac3Bdc5989b00d1edf1() {
+    private static String get588212ec44524cb59ce488958782c0b5() {
         JSONObject dto = new JSONObject();
         // 业务类型
         // dto.put("fee_type", "");
@@ -200,7 +200,7 @@ public class V2MerchantBusiModifyRequestDemo extends BaseCommonDemo {
         return dtoList.toJSONString();
     }
 
-    private static String get60d6fcb103b140bcA1adE1696875a531() {
+    private static String get8052345217414b4aAdd90fe545f5bf2f() {
         JSONObject dto = new JSONObject();
         // 联系人身份证号码
         // dto.put("id_card_number", "test");
@@ -212,7 +212,7 @@ public class V2MerchantBusiModifyRequestDemo extends BaseCommonDemo {
         return dto.toJSONString();
     }
 
-    private static String get6fd865f540934e538994F6a3fb1e054e() {
+    private static String getBd11177234f0440f8db3A66444c74375() {
         JSONObject dto = new JSONObject();
         // 证件持有人类型
         // dto.put("legal_type", "");
@@ -238,7 +238,7 @@ public class V2MerchantBusiModifyRequestDemo extends BaseCommonDemo {
         return dto.toJSONString();
     }
 
-    private static String getDb4bebebA9964e7487ca24611484d99b() {
+    private static String get0dbb710bC8764f30A5aa5cbde9357cfa() {
         JSONObject dto = new JSONObject();
         // 是否金融机构
         // dto.put("finance_institution_flag", "");
@@ -251,14 +251,14 @@ public class V2MerchantBusiModifyRequestDemo extends BaseCommonDemo {
         // 特殊行业id
         // dto.put("special_category_id", "");
         // 联系人信息对象
-        // dto.put("contact_person_info", get60d6fcb103b140bcA1adE1696875a531());
+        // dto.put("contact_person_info", get8052345217414b4aAdd90fe545f5bf2f());
         // 法人身份信息
-        // dto.put("legal_person_info", get6fd865f540934e538994F6a3fb1e054e());
+        // dto.put("legal_person_info", getBd11177234f0440f8db3A66444c74375());
 
         return dto.toJSONString();
     }
 
-    private static String get535af30dE2f14ad69841E9fcb7a95716() {
+    private static String getC337a9a39c00453aB9a94d4284472739() {
         JSONObject dto = new JSONObject();
         // *功能开关*
         // dto.put("switch_state", "test");
@@ -275,14 +275,14 @@ public class V2MerchantBusiModifyRequestDemo extends BaseCommonDemo {
         // 是否需要实名认证
         // dto.put("is_check_real_name", "");
         // 实名认证信息
-        // dto.put("al_real_name_info", getDb4bebebA9964e7487ca24611484d99b());
+        // dto.put("al_real_name_info", get0dbb710bC8764f30A5aa5cbde9357cfa());
 
         JSONArray dtoList = new JSONArray();
         dtoList.add(dto);
         return dtoList.toJSONString();
     }
 
-    private static String getDb6f633eF7be4b7d8a37485550d8e27d() {
+    private static String get33f0f111Ea984d759ed7E01dd0e7c199() {
         JSONObject dto = new JSONObject();
         // 联系人姓名联系人类型contact_type&#x3D;SUPER时必填。示例值：张三
         // dto.put("name", "test");
@@ -312,7 +312,7 @@ public class V2MerchantBusiModifyRequestDemo extends BaseCommonDemo {
         return dto.toJSONString();
     }
 
-    private static String get36bf1c2f0bf24f8a8fd39675ed1b021f() {
+    private static String get5dc568b47c1b41158b35B8b15c0734fb() {
         JSONObject dto = new JSONObject();
         // 开关状态
         // dto.put("switch_state", "test");
@@ -331,14 +331,14 @@ public class V2MerchantBusiModifyRequestDemo extends BaseCommonDemo {
         // 是否需要实名认证
         // dto.put("is_check_real_name", "");
         // 实名认证信息
-        // dto.put("wx_real_name_info", getDb6f633eF7be4b7d8a37485550d8e27d());
+        // dto.put("wx_real_name_info", get33f0f111Ea984d759ed7E01dd0e7c199());
 
         JSONArray dtoList = new JSONArray();
         dtoList.add(dto);
         return dtoList.toJSONString();
     }
 
-    private static String get9ea086279d6a4d0d9330E6e40b55bddf() {
+    private static String get783a8666Efe1404681630a0c2cc7fa97() {
         JSONObject dto = new JSONObject();
         // 银行业务手续费类型
         dto.put("charge_cate_code", "");
@@ -356,7 +356,7 @@ public class V2MerchantBusiModifyRequestDemo extends BaseCommonDemo {
         return dtoList.toJSONString();
     }
 
-    private static String get790f276d862e48d8B01fE2e690e0e250() {
+    private static String get5940c05fF8a448c0Af7e5bef6522798f() {
         JSONObject dto = new JSONObject();
         // 借记卡手续费（%）
         dto.put("debit_fee_rate", "3");
@@ -380,7 +380,7 @@ public class V2MerchantBusiModifyRequestDemo extends BaseCommonDemo {
         return dto.toJSONString();
     }
 
-    private static String getA53c8a3a9b0649cbB3a85f572616c48e() {
+    private static String get189e7c6728a54587Abd4603ec01b36b8() {
         JSONObject dto = new JSONObject();
         // *业务模式说明*请详细说明商户的业务模式，包括不限于（业务参与方、各方的权利及义务关系等）。最大500个汉字，必填&lt;br/&gt;&lt;font color&#x3D;&quot;green&quot;&gt;示例值：商户向企业采购产品，并将其展示在其电商平台上，用户注册后购买其产品，产品主要有家电、服饰、鞋帽等，用户购买产品的资金作为商户所得，商户根据订单情况进行物流配送。&lt;/font&gt;
         // dto.put("busi_instruction", "test");
@@ -392,12 +392,12 @@ public class V2MerchantBusiModifyRequestDemo extends BaseCommonDemo {
         return dto.toJSONString();
     }
 
-    private static String getFacd221974d440bf8a9eB1984f5943b1() {
+    private static String getBfc6094c3a0343b3A5ffE9d6bbf3937d() {
         JSONObject dto = new JSONObject();
         // *业务模式*
         // dto.put("balance_model", "test");
         // *业务情况说明*
-        // dto.put("description_info", getA53c8a3a9b0649cbB3a85f572616c48e());
+        // dto.put("description_info", get189e7c6728a54587Abd4603ec01b36b8());
         // 支付手续费(%)
         dto.put("fee_rate", "2");
         // 支付固定手续费(元)
@@ -418,7 +418,7 @@ public class V2MerchantBusiModifyRequestDemo extends BaseCommonDemo {
         return dto.toJSONString();
     }
 
-    private static String get6725a4189ab7447a8ebfE033dc3cc458() {
+    private static String getE78af34eF5b5465fB0c65c0c16ea4e9d() {
         JSONObject dto = new JSONObject();
         // 功能开关
         dto.put("switch_state", "0");
@@ -436,7 +436,7 @@ public class V2MerchantBusiModifyRequestDemo extends BaseCommonDemo {
         return dto.toJSONString();
     }
 
-    private static String get5379d0a89c6e4c89A02926c6b05b5b98() {
+    private static String get5118dd1cE02b4e408664Ab5498a003ff() {
         JSONObject dto = new JSONObject();
         // 业务类型
         // dto.put("pay_type", "");
@@ -454,7 +454,7 @@ public class V2MerchantBusiModifyRequestDemo extends BaseCommonDemo {
         return dtoList.toJSONString();
     }
 
-    private static String getD32d25ce68b146c095750e13d507dfe1() {
+    private static String get05b12df2446942d18fa0F78bdd8a1441() {
         JSONObject dto = new JSONObject();
         // 结算账户名
         // dto.put("card_name", "test");
@@ -490,7 +490,7 @@ public class V2MerchantBusiModifyRequestDemo extends BaseCommonDemo {
         return dto.toJSONString();
     }
 
-    private static String getE3698fa9963041338df62247ec2e7de3() {
+    private static String get5d330cae51f64144Bc0fCab93aab34d9() {
         JSONObject dto = new JSONObject();
         // 开户手续费(元)
         // dto.put("fee_fix_amt", "test");
@@ -502,7 +502,7 @@ public class V2MerchantBusiModifyRequestDemo extends BaseCommonDemo {
         return dto.toJSONString();
     }
 
-    private static String getCababba719dd457083e99d18c38532bb() {
+    private static String get80eb6f55B83a428dAb76629c1d6e4cd8() {
         JSONObject dto = new JSONObject();
         // 功能开关
         // dto.put("switch_state", "test");
@@ -521,16 +521,16 @@ public class V2MerchantBusiModifyRequestDemo extends BaseCommonDemo {
         // 交易手续费外扣汇付ID
         // dto.put("out_fee_huifuid", "");
         // 全域资金开户使用的银行卡信息
-        // dto.put("out_order_acct_card", getD32d25ce68b146c095750e13d507dfe1());
+        // dto.put("out_order_acct_card", get05b12df2446942d18fa0F78bdd8a1441());
         // 全域资金开户手续费
-        // dto.put("out_order_acct_open_fees", getE3698fa9963041338df62247ec2e7de3());
+        // dto.put("out_order_acct_open_fees", get5d330cae51f64144Bc0fCab93aab34d9());
         // 全域支付业务模式
         // dto.put("business_model", "");
 
         return dto.toJSONString();
     }
 
-    private static String getB25246ad3b9447198d0a4fac0ab10450() {
+    private static String get49fcd9c3F9b94b87B3a1B5151b5f3806() {
         JSONObject dto = new JSONObject();
         // *运营媒介类型*
         // dto.put("media_type", "test");
@@ -570,7 +570,7 @@ public class V2MerchantBusiModifyRequestDemo extends BaseCommonDemo {
         return dtoList.toJSONString();
     }
 
-    private static String get61966f16B1eb4ca193e7F3bbdb034e6b() {
+    private static String get90fe81beFffa425f9900780abd2b7d6e() {
         JSONObject dto = new JSONObject();
         // *文件id*
         // dto.put("file_id", "test");
@@ -582,7 +582,7 @@ public class V2MerchantBusiModifyRequestDemo extends BaseCommonDemo {
         return dtoList.toJSONString();
     }
 
-    private static String getA7b56f0b78b74c61AbecC4ed3ea15bf6() {
+    private static String getA69cb1a9D7934d06Ab19E79dfffbf85e() {
         JSONObject dto = new JSONObject();
         // 签约人类型
         // dto.put("type", "test");
@@ -598,7 +598,7 @@ public class V2MerchantBusiModifyRequestDemo extends BaseCommonDemo {
         return dto.toJSONString();
     }
 
-    private static String get4536af781cda4cf182fdF43699b63451() {
+    private static String get5387a27461e14ca1A379Ee1e7476188b() {
         JSONObject dto = new JSONObject();
         // 文件类型
         // dto.put("file_type", "test");
@@ -608,7 +608,7 @@ public class V2MerchantBusiModifyRequestDemo extends BaseCommonDemo {
         return dto.toJSONString();
     }
 
-    private static String getD26a78b679344baaAf21Bbbf3384cac4() {
+    private static String get8b00023fD3b84f5683bf5d5500dac1fa() {
         JSONObject dto = new JSONObject();
         // 联系人类型
         // dto.put("contact_type", "test");
@@ -623,7 +623,7 @@ public class V2MerchantBusiModifyRequestDemo extends BaseCommonDemo {
         // 联系人电子邮箱
         // dto.put("contact_email", "test");
         // 联系人资料联系人类型为经办人时必填F28-联系人身份证国徽面   F29-联系人身份证人像面F227-微信业务办理授权函&lt;br/&gt;&lt;font color&#x3D;&quot;green&quot;&gt;示例值：&lt;/font&gt;
-        // dto.put("contact_file_list", get4536af781cda4cf182fdF43699b63451());
+        // dto.put("contact_file_list", get5387a27461e14ca1A379Ee1e7476188b());
         // 证件有效期类型
         // dto.put("contact_cert_validity_type", "test");
         // 证件有效期开始日期
@@ -634,7 +634,7 @@ public class V2MerchantBusiModifyRequestDemo extends BaseCommonDemo {
         return dto.toJSONString();
     }
 
-    private static String getFf71b3fa4dbd42dcB2a10ab5478cb4f1() {
+    private static String get6716711857644126982cEafcfe8c7df9() {
         JSONObject dto = new JSONObject();
         // 文件类型
         // dto.put("file_type", "test");
@@ -646,7 +646,7 @@ public class V2MerchantBusiModifyRequestDemo extends BaseCommonDemo {
         return dtoList.toJSONString();
     }
 
-    private static String getF787aec3F8124b4b8a3e211f9250fabb() {
+    private static String getB26d91360f7e4cf1Ab2f0e5eb57d4ef4() {
         JSONObject dto = new JSONObject();
         // 登记证书类型
         // dto.put("cert_type", "test");
@@ -663,14 +663,14 @@ public class V2MerchantBusiModifyRequestDemo extends BaseCommonDemo {
         // 证书有效期开始日期
         // dto.put("cert_begin_date", "test");
         // 文件列表
-        // dto.put("cert_file_list", getFf71b3fa4dbd42dcB2a10ab5478cb4f1());
+        // dto.put("cert_file_list", get6716711857644126982cEafcfe8c7df9());
         // 证书有效期截止日期
         // dto.put("cert_end_date", "");
 
         return dto.toJSONString();
     }
 
-    private static String get473b5001B1b248eeA5a02988059f4f6d() {
+    private static String getA6cf6b95352e48c3AefdC6b307f9fc82() {
         JSONObject dto = new JSONObject();
         // 文件类型
         // dto.put("file_type", "test");
@@ -682,7 +682,7 @@ public class V2MerchantBusiModifyRequestDemo extends BaseCommonDemo {
         return dtoList.toJSONString();
     }
 
-    private static String getAd8fa475C574421d9368A1ba9ec02aad() {
+    private static String get2daf88deE0ee4b93Aaee054b0a90b75c() {
         JSONObject dto = new JSONObject();
         // 证件类型
         // dto.put("ubo_cert_type", "test");
@@ -697,7 +697,7 @@ public class V2MerchantBusiModifyRequestDemo extends BaseCommonDemo {
         // 证件有效期开始日期
         // dto.put("ubo_cert_begin_date", "test");
         // 文件列表
-        // dto.put("ubo_file_list", get473b5001B1b248eeA5a02988059f4f6d());
+        // dto.put("ubo_file_list", getA6cf6b95352e48c3AefdC6b307f9fc82());
         // 证件有效期截止日期
         // dto.put("ubo_cert_end_date", "");
 
@@ -706,17 +706,17 @@ public class V2MerchantBusiModifyRequestDemo extends BaseCommonDemo {
         return dtoList.toJSONString();
     }
 
-    private static String get1155723d35564e5b971885f7aa10af3f() {
+    private static String getEef1d2812c4540f998068d839868475e() {
         JSONObject dto = new JSONObject();
         // 经营者/法人是否为受益人
         // dto.put("ubo_type", "test");
         // 受益人信息列表jsonArray格式,当ubo_type为Y时可不填
-        // dto.put("ubo_info_list", getAd8fa475C574421d9368A1ba9ec02aad());
+        // dto.put("ubo_info_list", get2daf88deE0ee4b93Aaee054b0a90b75c());
 
         return dto.toJSONString();
     }
 
-    private static String getD38027409bc845a7B5edE086643479b2() {
+    private static String get6874088c76944eadB5e4Cd83b8342cf1() {
         JSONObject dto = new JSONObject();
         // 文件类型
         // dto.put("file_type", "test");
@@ -726,7 +726,7 @@ public class V2MerchantBusiModifyRequestDemo extends BaseCommonDemo {
         return dto.toJSONString();
     }
 
-    private static String get896e37dbAc084215B709B98e07d96276() {
+    private static String get38fbcfb0E9ca4d2590ce82d0593e56b2() {
         JSONObject dto = new JSONObject();
         // 文件类型
         // dto.put("file_type", "test");
@@ -736,7 +736,7 @@ public class V2MerchantBusiModifyRequestDemo extends BaseCommonDemo {
         return dto.toJSONString();
     }
 
-    private static String get916fe3547b8747ecAceb6ffed4051636() {
+    private static String get3897e4ecB6834ab485798910cc9c1394() {
         JSONObject dto = new JSONObject();
         // 经营场景类型
         // dto.put("sales_scenes_type", "test");
@@ -765,9 +765,9 @@ public class V2MerchantBusiModifyRequestDemo extends BaseCommonDemo {
         // 商家企业微信CorpID开通企业微信场景时填入；&lt;font color&#x3D;&quot;green&quot;&gt;示例值：xxxxx&lt;/font&gt;
         // dto.put("sub_corp_id", "test");
         // 文件列表
-        // dto.put("sales_scenes_file_list", get896e37dbAc084215B709B98e07d96276());
+        // dto.put("sales_scenes_file_list", get38fbcfb0E9ca4d2590ce82d0593e56b2());
         // 文件列表
-        // dto.put("fee_rate_file_list", getD38027409bc845a7B5edE086643479b2());
+        // dto.put("fee_rate_file_list", get6874088c76944eadB5e4Cd83b8342cf1());
         // 门店名称
         // dto.put("biz_store_name", "");
         // 门店省市编码
@@ -778,7 +778,7 @@ public class V2MerchantBusiModifyRequestDemo extends BaseCommonDemo {
         return dto.toJSONString();
     }
 
-    private static String get5e98d3c918ac479eAa1eF571fe37fe9e() {
+    private static String get22c01cdf04b7433eA125D369b9c9a515() {
         JSONObject dto = new JSONObject();
         // 账户类型
         // dto.put("card_type", "test");
@@ -800,7 +800,7 @@ public class V2MerchantBusiModifyRequestDemo extends BaseCommonDemo {
         return dto.toJSONString();
     }
 
-    private static String getDc06c574Fc0c466c9b389d3d465f39d2() {
+    private static String get7eb6ea5299b846ee83950d68c6adadba() {
         JSONObject dto = new JSONObject();
         // 文件类型
         // dto.put("file_type", "test");
@@ -812,7 +812,7 @@ public class V2MerchantBusiModifyRequestDemo extends BaseCommonDemo {
         return dtoList.toJSONString();
     }
 
-    private static String getBe178278D11a4c44A764B5225abdf5f9() {
+    private static String get3d496791F6aa4c90A1bc80e6f7bbbb71() {
         JSONObject dto = new JSONObject();
         // 申请服务
         // dto.put("service_code", "test");
@@ -825,34 +825,34 @@ public class V2MerchantBusiModifyRequestDemo extends BaseCommonDemo {
         // 操作类型ADD-新增， UPDATE-修改， 默认新增；&lt;font color&#x3D;&quot;green&quot;&gt;示例值：ADD&lt;/font&gt;
         // dto.put("operate_type", "test");
         // 联系人信息jsonObject字符串,新增时必填
-        // dto.put("contact_info", getD26a78b679344baaAf21Bbbf3384cac4());
+        // dto.put("contact_info", get8b00023fD3b84f5683bf5d5500dac1fa());
         // 特殊主体登记证书jsonObject字符串，商户营业执照类型为政府机关/事业单位/其他组织时，传入相应信息。新增时需填入
-        // dto.put("certificate_info", getF787aec3F8124b4b8a3e211f9250fabb());
+        // dto.put("certificate_info", getB26d91360f7e4cf1Ab2f0e5eb57d4ef4());
         // 最终受益人信息jsonObject字符串，商户类型为企业时，微信侧必填。（如果基本信息里有的话，可以不传取 huifu_id 对应的信息）。新增时填入
-        // dto.put("ubo_info", get1155723d35564e5b971885f7aa10af3f());
+        // dto.put("ubo_info", getEef1d2812c4540f998068d839868475e());
         // 经营场景jsonObject字符串，新增时填入
-        // dto.put("sales_info", get916fe3547b8747ecAceb6ffed4051636());
+        // dto.put("sales_info", get3897e4ecB6834ab485798910cc9c1394());
         // 银行账户信息jsonObject字符串，该字段不填时，取商户在汇付系统录入的结算账号信息。新增或修改时填入，修改时必填
-        // dto.put("wx_card_info", get5e98d3c918ac479eAa1eF571fe37fe9e());
+        // dto.put("wx_card_info", get22c01cdf04b7433eA125D369b9c9a515());
         // 补充说明信息
         // dto.put("business_addition_msg", "");
         // 补充说明文件列表
-        // dto.put("addition_file_list", getDc06c574Fc0c466c9b389d3d465f39d2());
+        // dto.put("addition_file_list", get7eb6ea5299b846ee83950d68c6adadba());
 
         return dto.toJSONString();
     }
 
-    private static String getBc3c15758a314d418122291dda43bf2d() {
+    private static String get1e1c95b3Ea45423c887dFa88ab799293() {
         JSONObject dto = new JSONObject();
         // 微信子商户号
         // dto.put("sub_mch_id", "test");
         // 配置集合
-        // dto.put("wx_zl_pay_conf_list", getBe178278D11a4c44A764B5225abdf5f9());
+        // dto.put("wx_zl_pay_conf_list", get3d496791F6aa4c90A1bc80e6f7bbbb71());
 
         return dto.toJSONString();
     }
 
-    private static String getB4f4917b30434068B9c4Ddfbc19df363() {
+    private static String getC1de940213f64aeaB4cdE5fcbeef1c5e() {
         JSONObject dto = new JSONObject();
         // 文件类型
         // dto.put("file_type", "test");
@@ -864,7 +864,7 @@ public class V2MerchantBusiModifyRequestDemo extends BaseCommonDemo {
         return dtoList.toJSONString();
     }
 
-    private static String getFff133434e6a4cbd9e49C33a11c2da87() {
+    private static String get9522595eA80e4028Af24976f865d4f4a() {
         JSONObject dto = new JSONObject();
         // 申请类型
         // dto.put("apply_type", "test");
@@ -873,7 +873,7 @@ public class V2MerchantBusiModifyRequestDemo extends BaseCommonDemo {
         // 服务费率仅支持渠道商。平台商户调用不支持该字段服务费率（%），0.38~3之间，精确到0.01。&lt;font color&#x3D;&quot;green&quot;&gt;示例值：0.06&lt;/font&gt;
         // dto.put("fee_rate", "test");
         // 文件列表
-        // dto.put("file_list", getB4f4917b30434068B9c4Ddfbc19df363());
+        // dto.put("file_list", getC1de940213f64aeaB4cdE5fcbeef1c5e());
         // 联系人姓名
         // dto.put("contact_name", "");
         // 联系人手机号
@@ -894,7 +894,7 @@ public class V2MerchantBusiModifyRequestDemo extends BaseCommonDemo {
         return dto.toJSONString();
     }
 
-    private static JSON get997e98a3112147bfA72341fdf8a69322() {
+    private static JSON getF49bb1a725b14b029882574af6c44da7() {
         JSONObject dto = new JSONObject();
         // 分账比例
         // dto.put("fee_rate", "test");
@@ -906,7 +906,7 @@ public class V2MerchantBusiModifyRequestDemo extends BaseCommonDemo {
         return dtoList;
     }
 
-    private static JSON getC333fc13843a4f748041541d071720a3() {
+    private static JSON getF791181e0a3b4aed8660677aa7c4a8e3() {
         JSONObject dto = new JSONObject();
         // *业务模式说明*
         // dto.put("busi_instruction", "test");
@@ -918,7 +918,7 @@ public class V2MerchantBusiModifyRequestDemo extends BaseCommonDemo {
         return dto;
     }
 
-    private static String get2e79e0f8Dfa641aaAbe00cfc52d792d9() {
+    private static String get88a5c6cf765647ebB990D9c38cad84f4() {
         JSONObject dto = new JSONObject();
         // 分账规则来源
         // dto.put("rule_origin", "test");
@@ -929,7 +929,7 @@ public class V2MerchantBusiModifyRequestDemo extends BaseCommonDemo {
         // 分账模式
         // dto.put("scene", "test");
         // 分账明细
-        // dto.put("acct_split_bunch_list", get997e98a3112147bfA72341fdf8a69322());
+        // dto.put("acct_split_bunch_list", getF49bb1a725b14b029882574af6c44da7());
         // 生效类型
         // dto.put("start_type", "");
         // 交易手续费外扣开关
@@ -943,12 +943,12 @@ public class V2MerchantBusiModifyRequestDemo extends BaseCommonDemo {
         // 固定手续费
         // dto.put("per_amt", "");
         // 业务情况说明
-        // dto.put("split_ext_info", getC333fc13843a4f748041541d071720a3());
+        // dto.put("split_ext_info", getF791181e0a3b4aed8660677aa7c4a8e3());
 
         return dto.toJSONString();
     }
 
-    private static String getB0f5629fD96f42779e96415a5e034b93() {
+    private static String get2ec9b470Dc304f2d87e23f7361dec0e3() {
         JSONObject dto = new JSONObject();
         // 借记手续费（%）借记卡费率与贷记卡费率不能同时为空;保留2位小数，最大值100.00，最小值0.00；&lt;font color&#x3D;&quot;green&quot;&gt;示例值：0.02&lt;/font&gt;
         // dto.put("debit_fee_rate", "test");
@@ -968,7 +968,7 @@ public class V2MerchantBusiModifyRequestDemo extends BaseCommonDemo {
         return dto.toJSONString();
     }
 
-    private static String getF8203121Db1444f9A724632a461bb794() {
+    private static String get1b63be86018f48df9c0587c62ea0ce51() {
         JSONObject dto = new JSONObject();
         // 代发业务类型
         // dto.put("surrogate_type", "test");
@@ -998,7 +998,7 @@ public class V2MerchantBusiModifyRequestDemo extends BaseCommonDemo {
         return dtoList.toJSONString();
     }
 
-    private static String get9f8c46555bc444deB8729eb31b805596() {
+    private static String getB124d77d63864441989948ade3348d8d() {
         JSONObject dto = new JSONObject();
         // 大额支付业务模式
         // dto.put("business_model", "test");
@@ -1022,10 +1022,10 @@ public class V2MerchantBusiModifyRequestDemo extends BaseCommonDemo {
         return dtoList.toJSONString();
     }
 
-    private static String get7994c6b214bb43269d9e471aad9c9619() {
+    private static String get9e01d033910d42e992d65f2a84f032db() {
         JSONObject dto = new JSONObject();
         // 大额支付配置列表
-        // dto.put("large_amt_pay_config_info_list", get9f8c46555bc444deB8729eb31b805596());
+        // dto.put("large_amt_pay_config_info_list", getB124d77d63864441989948ade3348d8d());
         // 交易手续费外扣huifuId交易手续费外扣时必填；&lt;font color&#x3D;&quot;green&quot;&gt;示例值：6666000108854952&lt;/font&gt;
         // dto.put("out_fee_huifu_id", "test");
         // 交易手续费外扣账户号交易手续费外扣时必填；&lt;font color&#x3D;&quot;green&quot;&gt;示例值：F00598602&lt;/font&gt;
@@ -1038,7 +1038,7 @@ public class V2MerchantBusiModifyRequestDemo extends BaseCommonDemo {
         return dto.toJSONString();
     }
 
-    private static String get73b318df8691470f9dedD51fe0080064() {
+    private static String get56845c6d0314448bA33a98ac93f6bbbd() {
         JSONObject dto = new JSONObject();
         // 代发复核开关
         // dto.put("agent_recheck_flag", "");
@@ -1050,7 +1050,7 @@ public class V2MerchantBusiModifyRequestDemo extends BaseCommonDemo {
         return dto.toJSONString();
     }
 
-    private static String get5e0fb8ec802a4dc4B228171b958b061b() {
+    private static JSON get26a5516f2a1c474a8b0287b61628f8b6() {
         JSONObject dto = new JSONObject();
         // 操作人姓名银行名称非平安银行时，需填写；示例：张三
         // dto.put("user_name", "test");
@@ -1075,10 +1075,10 @@ public class V2MerchantBusiModifyRequestDemo extends BaseCommonDemo {
         // 附言
         // dto.put("remark", "");
 
-        return dto.toJSONString();
+        return dto;
     }
 
-    private static JSON get30fd27c156684f318ea385ab700ddab2() {
+    private static JSON get7a07b1b00c2d46b48cf5A9667f9934c7() {
         JSONObject dto = new JSONObject();
         // 捷行付手续费外扣汇付ID捷行付设置手续费时必填；&lt;font color&#x3D;&quot;green&quot;&gt;示例值：6666000108854952&lt;/font&gt;
         // dto.put("out_fee_huifuid", "test");
@@ -1094,27 +1094,71 @@ public class V2MerchantBusiModifyRequestDemo extends BaseCommonDemo {
         return dto;
     }
 
-    private static String get95e6f12344e7482cBc98Cea89e932cb4() {
+    private static JSON get340919caE1604c7f836dC877e59de295() {
         JSONObject dto = new JSONObject();
         // 账户类型
         // dto.put("acct_type", "test");
-        // 开通状态
-        // dto.put("open_flag", "test");
         // 银行名称
         // dto.put("bank_name", "test");
         // 银行账户信息当账户类型为银行账户时必填
-        // dto.put("jxf_bank_info", get5e0fb8ec802a4dc4B228171b958b061b());
+        // dto.put("jxf_bank_info", get26a5516f2a1c474a8b0287b61628f8b6());
         // 付款确认请求URL付款确认标识为Y时，该字段必填
         // dto.put("pay_confirm_req_url", "test");
         // 手续费信息
-        // dto.put("jxf_fee_info", get30fd27c156684f318ea385ab700ddab2());
+        // dto.put("jxf_fee_info", get7a07b1b00c2d46b48cf5A9667f9934c7());
         // 付款确认标识
         // dto.put("pay_confirm_flag", "");
+
+        return dto;
+    }
+
+    private static JSON getFb7132ac2f87465b866573260a345404() {
+        JSONObject dto = new JSONObject();
+        // 捷行付手续费外扣汇付ID捷行付设置手续费时必填；&lt;font color&#x3D;&quot;green&quot;&gt;示例值：6666000108854952&lt;/font&gt;
+        // dto.put("out_fee_huifuid", "test");
+        // 虚拟卡开卡手续费（元）
+        // dto.put("open_card_fix_fee", "");
+        // 虚拟卡额度发放手续费（%）
+        // dto.put("quota_issue_fee_rate", "");
+        // 捷行付手续费内外扣标记
+        // dto.put("out_fee_flag", "");
+        // 捷行付手续费扣款账户类型
+        // dto.put("out_fee_acct_type", "");
+
+        return dto;
+    }
+
+    private static JSON getD401176f53ad41719a5c44100714e724() {
+        JSONObject dto = new JSONObject();
+        // 付款背景介绍
+        // dto.put("payment_background", "");
+        // 适用场景，多选逗号分隔
+        // dto.put("apply_scenes", "");
+        // 微信商户号
+        // dto.put("sub_mch_id", "");
+        // 微信企业码手续费信息
+        // dto.put("jxf_fee_info", getFb7132ac2f87465b866573260a345404());
+
+        return dto;
+    }
+
+    private static String get2d34db1c19004577B08cD2f6ce30cf84() {
+        JSONObject dto = new JSONObject();
+        // 银行模式配置当开通bank_pay_open_flag时必填
+        // dto.put("jxf_bank_pay_info", get340919caE1604c7f836dC877e59de295());
+        // 默认通道当开通bank_pay_open_flag或wx_ent_pay_open_flag时必填。1-银行通道 2-微信企业码
+        // dto.put("default_channel", "test");
+        // 银行模式开关
+        // dto.put("bank_pay_open_flag", "");
+        // 微信企业码模式开关
+        // dto.put("wx_ent_pay_open_flag", "");
+        // 微信企业码模式配置
+        // dto.put("wx_ent_pay_info", getD401176f53ad41719a5c44100714e724());
 
         return dto.toJSONString();
     }
 
-    private static String get01d5830d69ee428e8fc8Cdfebe320e95() {
+    private static String get9355e8331bec43ff94be595c662433a3() {
         JSONObject dto = new JSONObject();
         // 合单支付模式
         // dto.put("merge_pay_mode", "test");
@@ -1122,17 +1166,17 @@ public class V2MerchantBusiModifyRequestDemo extends BaseCommonDemo {
         return dto.toJSONString();
     }
 
-    private static String get7865978bDaa1425bA4de340294477601() {
+    private static String getAcb53ea3D02b4136Ab428e46c66fcd30() {
         JSONObject dto = new JSONObject();
         // 合单支付开关
         // dto.put("merge_pay_flag", "test");
         // 合单支付配置合单支付配置 （当合单支付开关为开时必填）
-        // dto.put("merge_pay_config", get01d5830d69ee428e8fc8Cdfebe320e95());
+        // dto.put("merge_pay_config", get9355e8331bec43ff94be595c662433a3());
 
         return dto.toJSONString();
     }
 
-    private static String getF0c1086a526544e39b7125fb4b0b66d9() {
+    private static String get7913e0cc213b4874A73e9d4a31f44ea0() {
         JSONObject dto = new JSONObject();
         // 手续费（%）
         // dto.put("fee_rate", "");

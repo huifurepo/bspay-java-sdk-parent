@@ -39,11 +39,11 @@ public class V2TradeInstallmentPaymentRequestDemo extends BaseCommonDemo {
         // 商品描述
         request.setGoodsDesc("手机");
         // 安全信息
-        request.setRiskCheckData(get1257a32f2ef14be2B961Db0c19b3d9f2());
+        request.setRiskCheckData(get3b0fef6d06604d26AbffA7e31aa7c084());
         // 京东白条分期信息trans_type&#x3D;JDBT时，必填jsonObject字符串，京东白条分期相关信息通过该参数集上送
-        request.setJdbtData(get8c5acd7aCf444fc2Bc680dd4aee003b4());
+        request.setJdbtData(get3ebb29245fa14cc8B62332c01fb31484());
         // 银联聚分期信息trans_type&#x3D;YLJFQ-银联聚分期时，必填jsonObject字符串，银联聚分期相关信息通过该参数集上送
-        // request.setYljfqData(getDddbce9400d34548Aa28C4b1e2065d66());
+        // request.setYljfqData(get71a9c8baBd18471cAfec986c4c37ca78());
 
         // 设置非必填字段
         Map<String, Object> extendInfoMap = getExtendInfos();
@@ -80,11 +80,11 @@ public class V2TradeInstallmentPaymentRequestDemo extends BaseCommonDemo {
         // 商户贴息标记
         // extendInfoMap.put("fq_mer_discount_flag", "");
         // 分账对象
-        extendInfoMap.put("acct_split_bunch", getD4fa236f35a2438d92a3E082b9201759());
+        extendInfoMap.put("acct_split_bunch", getBbb49b81Ed224d60B5a90888176feeed());
         return extendInfoMap;
     }
 
-    private static JSON get98bef6f0C9c94035A281E381ea90aa2e() {
+    private static JSON getD52b713240fa4341Bb4bAefac1ec6f60() {
         JSONObject dto = new JSONObject();
         // 商户号
         dto.put("huifu_id", "6666000100000000");
@@ -100,19 +100,19 @@ public class V2TradeInstallmentPaymentRequestDemo extends BaseCommonDemo {
         return dtoList;
     }
 
-    private static String getD4fa236f35a2438d92a3E082b9201759() {
+    private static String getBbb49b81Ed224d60B5a90888176feeed() {
         JSONObject dto = new JSONObject();
         // 百分比分账标志
         dto.put("percentage_flag", "Y");
         // 是否净值分账
         dto.put("is_clean_split", "N");
         // 分账明细
-        dto.put("acct_infos", get98bef6f0C9c94035A281E381ea90aa2e());
+        dto.put("acct_infos", getD52b713240fa4341Bb4bAefac1ec6f60());
 
         return dto.toJSONString();
     }
 
-    private static String get1257a32f2ef14be2B961Db0c19b3d9f2() {
+    private static String get3b0fef6d06604d26AbffA7e31aa7c084() {
         JSONObject dto = new JSONObject();
         // 经度
         dto.put("longitude", "126.630128");
@@ -126,21 +126,67 @@ public class V2TradeInstallmentPaymentRequestDemo extends BaseCommonDemo {
         return dto.toJSONString();
     }
 
-    private static String get8c5acd7aCf444fc2Bc680dd4aee003b4() {
+    private static JSON get6e9ec526C42b4a02B5d32e43989f7c83() {
+        JSONObject dto = new JSONObject();
+        // 收货人姓名
+        // dto.put("name", "test");
+        // 收货省
+        // dto.put("province", "test");
+        // 收货市
+        // dto.put("city", "test");
+        // 收货区
+        // dto.put("county", "test");
+        // 收货地址
+        // dto.put("address", "test");
+        // 收货手机号
+        // dto.put("mobile", "test");
+
+        return dto;
+    }
+
+    private static JSON get5e9f5d56Efab4b79861f4984a8950387() {
+        JSONObject dto = new JSONObject();
+        // 消费场景
+        // dto.put("scene", "test");
+        // 配送方式
+        // dto.put("pickup", "test");
+        // 下单设备号
+        // dto.put("order_eid", "test");
+        // 下单账号
+        // dto.put("order_account", "test");
+        // 下单账号注册时间
+        // dto.put("acct_reg_time", "test");
+        // SN码
+        // dto.put("sn_code", "test");
+
+        return dto;
+    }
+
+    private static String get3ebb29245fa14cc8B62332c01fb31484() {
         JSONObject dto = new JSONObject();
         // 商品数量
         dto.put("goods_num", "3");
+        // 商品名称
+        // dto.put("goods_name", "test");
+        // 商品类型
+        // dto.put("goods_type", "test");
+        // 商品单价
+        // dto.put("goods_price", "test");
         // 下单来源
         dto.put("order_source", "微信APP扫一扫");
         // 请求来源类型
         dto.put("order_source_type", "H5");
+        // 收货信息规则：风控信息.配送场景risk_info.pickup&#x3D;01时，必填jsonObject对象
+        // dto.put("receiver_info", get6e9ec526C42b4a02B5d32e43989f7c83());
+        // 风控信息
+        // dto.put("risk_info", get5e9f5d56Efab4b79861f4984a8950387());
         // 同步通知页面
         dto.put("callback_url", "https://www.baidu.com");
 
         return dto.toJSONString();
     }
 
-    private static JSON get3e5c04694365421bA9f34d0688df02b4() {
+    private static JSON getD43a0a91408f4a358a22Feea8a62c67e() {
         JSONObject dto = new JSONObject();
         // 证件类型
         // dto.put("certify_type", "test");
@@ -152,7 +198,7 @@ public class V2TradeInstallmentPaymentRequestDemo extends BaseCommonDemo {
         return dto;
     }
 
-    private static JSON get5b725ca8698d42779af34d580d28300a() {
+    private static JSON getEa0751c8F0904334910f35597cf55527() {
         JSONObject dto = new JSONObject();
         // 标记类型
         // dto.put("token_type", "test");
@@ -164,7 +210,7 @@ public class V2TradeInstallmentPaymentRequestDemo extends BaseCommonDemo {
         return dto;
     }
 
-    private static String getDddbce9400d34548Aa28C4b1e2065d66() {
+    private static String get71a9c8baBd18471cAfec986c4c37ca78() {
         JSONObject dto = new JSONObject();
         // 限定付款银行卡号原文最大为20位，密文最大长度为2048；使用斗拱公钥做RSA加密；限定付款银行卡号与限定付款银行卡号掩码仅需上送一个,若限定了卡号信息该笔订单无法在pay_info拉起支付页面更换卡号支付示例值：b9LE5RccVVLChrHgo9lvp……PhWhjKrWg2NPfbe0mkQ&#x3D;&#x3D;
         // dto.put("limit_pay_card_no", "test");
@@ -183,13 +229,13 @@ public class V2TradeInstallmentPaymentRequestDemo extends BaseCommonDemo {
         // 门店名称用于前端展示商户门店名称。（需与store_info一起上送该字段，不能单独上送），不能超过15个汉字和字符
         // dto.put("store_name", "test");
         // 身份信息身份信息：场景标识为“01-实名认证”情况下，必须上送实名信息；场景标识为“02-联合登陆”下，可选上送。注：（1）实名认证场景下需同时上送姓名及证件号码（2）联合登录场景下可选上送姓名及证件号码（3）限定身份信息场景下必须上送姓名，证件号码可选上送，支持上送全量证件。
-        // dto.put("customer_info", get3e5c04694365421bA9f34d0688df02b4());
+        // dto.put("customer_info", getD43a0a91408f4a358a22Feea8a62c67e());
         // 商品详细信息
         // dto.put("body_info", "");
         // 同步通知页面
         // dto.put("callback_url", "");
         // 标记化支付信息
-        // dto.put("token_pay_info", get5b725ca8698d42779af34d580d28300a());
+        // dto.put("token_pay_info", getEa0751c8F0904334910f35597cf55527());
 
         return dto.toJSONString();
     }

@@ -82,15 +82,15 @@ public class V2QuickbuckleWithholdApplyRequestDemo extends BaseCommonDemo {
         // 个人证件有效期到期日
         extendInfoMap.put("cert_end_date", "20260504");
         // 设备信息域
-        extendInfoMap.put("trx_device_info", getB56bfbeeE390414999542cc647b3ed9a());
+        extendInfoMap.put("trx_device_info", get8dc88d26811448e0A94c25ccffea1dd7());
         // 风控信息
-        extendInfoMap.put("risk_info", getF494b2e9E5cf4fe592d8Fa81cc893071());
+        extendInfoMap.put("risk_info", get91acf9e1D5fd42d3B0bc9859d3e7e1c8());
         // 代扣绑卡类型
         // extendInfoMap.put("binding_card_type", "");
         return extendInfoMap;
     }
 
-    private static JSON getB56bfbeeE390414999542cc647b3ed9a() {
+    private static JSON get8dc88d26811448e0A94c25ccffea1dd7() {
         JSONObject dto = new JSONObject();
         // 银行预留手机号
         dto.put("trx_mobile_num", "15556622368");
@@ -114,7 +114,7 @@ public class V2QuickbuckleWithholdApplyRequestDemo extends BaseCommonDemo {
         return dto;
     }
 
-    private static JSON getF494b2e9E5cf4fe592d8Fa81cc893071() {
+    private static JSON get91acf9e1D5fd42d3B0bc9859d3e7e1c8() {
         JSONObject dto = new JSONObject();
         // IP类型
         dto.put("ip_type", "04");

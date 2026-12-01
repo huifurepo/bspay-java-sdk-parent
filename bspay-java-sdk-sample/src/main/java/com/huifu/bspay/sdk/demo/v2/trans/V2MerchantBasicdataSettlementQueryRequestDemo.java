@@ -61,10 +61,6 @@ public class V2MerchantBasicdataSettlementQueryRequestDemo extends BaseCommonDem
         extendInfoMap.put("page_num", "1");
         // 交易状态
         extendInfoMap.put("trans_stat", "I");
-        // 排序字段
-        extendInfoMap.put("sort_column", "10");
-        // 排序顺序
-        extendInfoMap.put("sort_order", "DESC");
         return extendInfoMap;
     }
 
